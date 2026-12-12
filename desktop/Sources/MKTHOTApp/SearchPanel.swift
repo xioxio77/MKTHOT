@@ -41,9 +41,15 @@ extension WorkbenchModel {
             let channels = item.channels.flatMap { [$0.channel, $0.finding] }
             let sources = item.sources.flatMap { [$0.title, $0.publisher, $0.note] }
             let metadata = [item.valueType, item.evidenceBoundary].compactMap { $0 }
+            var caseFields: [String] = [item.dek, item.question]
+            caseFields.append(contentsOf: sections)
+            caseFields.append(contentsOf: item.themes ?? [])
+            caseFields.append(contentsOf: item.openQuestions)
+            caseFields.append(contentsOf: channels)
+            caseFields.append(contentsOf: sources)
+            caseFields.append(contentsOf: metadata)
             add(id: "case:" + item.id, kind: "案例", title: item.title,
-                fields: [item.dek, item.question] + sections + (item.themes ?? []) + item.openQuestions
-                    + channels + sources + metadata,
+                fields: caseFields,
                 target: .article(item.id))
             for figure in item.visualReferences {
                 add(id: "figure:\(item.id):\(figure.asset)", kind: "图注", title: figure.label,
@@ -64,9 +70,12 @@ extension WorkbenchModel {
         }
         for article in workspace.originals.articles {
             let learning = article.learning.map { [$0.question] + $0.mechanisms } ?? []
+            var articleFields: [String] = article.body
+            articleFields.append(contentsOf: article.themes)
+            articleFields.append(contentsOf: learning)
+            articleFields.append(contentsOf: [article.whyWorth, article.value, article.boundary].compactMap { $0 })
             add(id: "original-article:" + article.id, kind: "个人文章", title: article.title,
-                fields: article.body + article.themes + learning
-                    + [article.whyWorth, article.value, article.boundary].compactMap { $0 },
+                fields: articleFields,
                 target: .original(.article(article.id)))
         }
         for capture in workspace.originals.captures {
