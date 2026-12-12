@@ -1,0 +1,40 @@
+.DS_Store
+**/node_modules
+**/dist
+**/.vite
+**/.cache
+*.log
+.env
+.env.*
+!.env.example
+
+# Native Swift build outputs
+desktop/.build/
+*.app
+*.dmg
+
+# Local private workspace, recovery, consumption & discovery state (never tracked)
+.local
+personal-local
+personal-recovery
+app/var/workbench-private
+app/var/personal-recovery
+app/var/daily-consumption
+app/var/discovery-ledger
+docs/workstation-preview/.local
+*.docx
+*.qoder.site
+.codex/
+.migration-check/
+
+# Generated public projection outputs (rebuilt cleanly via `cd site && npm run check`)
+site/public/data/
+site/public/images/
+
+# Local-study artworks stay strictly on each user's local machine (copyright hygiene).
+# Managed automatically by sync_mkthot_public.py — do not edit manually.
+# BEGIN OFFICIAL-MEDIA ALLOWLIST
+app/content/research-cases/materials/*
+!app/content/research-cases/materials/nike-qinwen-gold.webp
+!app/content/research-cases/materials/nike-qinwen-paris.webp
+# END OFFICIAL-MEDIA ALLOWLIST

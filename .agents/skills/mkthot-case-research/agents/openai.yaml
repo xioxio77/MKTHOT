@@ -1,0 +1,4 @@
+interface:
+  display_name: "MKTHOT 营销案例深研"
+  short_description: "以克制品牌同行视角完成原图核验、横纵调研与双端案例撰稿（Mac 深研 + Web 轻阅读）"
+  default_prompt: "使用 $mkthot-case-research，按原图核验、前置横纵调研、独立品牌视角反方自检的流程研究该案例，输出 Web 图文共生精简版、Mac 深研版、淡色证据附录与带立场的取舍点，并逐项过检 7 项复核清单。"

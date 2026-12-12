@@ -1,0 +1,28 @@
+{
+  "name": "mkthot-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "content": "node tools/project-content.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node tools/emit-route-entrypoints.mjs && node tools/validate-projection.mjs --scan-public-artifacts",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test:routes": "node --test tools/route-entrypoints.test.mjs",
+    "test:research": "node --test tools/research-contract.test.mjs tools/search.test.mjs tools/time.test.mjs tools/reading-edition.test.mjs tools/project-content.test.mjs tools/route-entrypoints.test.mjs tools/library-parity.test.mjs tools/research-transfer.test.mjs tools/content-download.test.mjs",
+    "validate:content": "node tools/validate-projection.mjs",
+    "check": "npm run content && npm run validate:content && npm run typecheck && npm run build"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.9.0",
+    "vite": "^6.4.3"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "mkthot-app",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "v2:validate": "node scripts/v2-validate.mjs",
+    "v2:sync": "node scripts/v2-sync.mjs",
+    "v2:discover": "node scripts/v2-discover.mjs",
+    "v2:leads": "node scripts/v2-leads.mjs",
+    "test:policy": "node scripts/repository-policy.mjs",
+    "test:v2": "node --test scripts/repository-policy.test.mjs scripts/v2-validate.test.mjs scripts/v2-discover.test.mjs scripts/v2-discovery-feed.test.mjs scripts/v2-discovery-html.test.mjs scripts/v2-leads.test.mjs scripts/v2-packet.test.mjs"
+  },
+  "dependencies": {
+    "cheerio": "1.1.2"
+  }
+}

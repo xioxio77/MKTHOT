@@ -1,0 +1,296 @@
+{
+  "channels" : [
+    {
+      "channel" : "Nike 官方新闻与媒体素材",
+      "finding" : "确认夺金日期、运动员本人引语和两张英文官方素材。官方包没有直接替中国市场三张中文海报提供完整原件身份。",
+      "sourceIds" : [
+        "nike-official-gold",
+        "nike-official-paris-image",
+        "nike-official-winning-image"
+      ]
+    },
+    {
+      "channel" : "Nike 官方微博与视频内容",
+      "finding" : "行业项目页将晋级和夺金海报标为比赛期间的官方微博内容，SocialBeta 记录官方视频与持续跟进。现有可访问材料未取得官方账号完整互动数据。",
+      "sourceIds" : [
+        "nike-digitaling-posters",
+        "nike-socialbeta-series"
+      ]
+    },
+    {
+      "channel" : "城市户外",
+      "finding" : "赛前海报进入北京、上海等地，夺金后“胜利，会回答一切”出现在北京三里屯与上海淮海中路大屏。准确点位总量、上刊周期和媒体花费未公开。",
+      "sourceIds" : [
+        "nike-jiemian-field",
+        "nike-cbndata-campaign"
+      ]
+    },
+    {
+      "channel" : "门店与电商",
+      "finding" : "夺金后定制 T 恤把“奖牌”改成“金牌”，在线上线下发售并出现阶段性售罄报道。它是零售动作，不能反写成夺冠海报的画内字，也不能单独证明增量销量。",
+      "sourceIds" : [
+        "nike-jiemian-field",
+        "nike-socialbeta-series"
+      ]
+    },
+    {
+      "channel" : "媒体与用户转述",
+      "finding" : "现场照片、店员说法和系列海报被行业媒体及社交用户持续转述。可以确认传播被看见，缺统一的曝光、互动、品牌归因与销售对照。",
+      "sourceIds" : [
+        "nike-jiemian-field",
+        "nike-socialbeta-series",
+        "nike-cbndata-campaign"
+      ]
+    }
+  ],
+  "contentHash" : "a78bbef73771e9d972007eb5a521b8545e7788f17390527697199c7153d9f86a",
+  "dek" : "别家还在备好祝贺模板等赛果时，Nike 提前把郑钦文的野心送上街头，顺赛程续写同一个人，也赌上了押错赛果的舆论账。",
+  "evidenceBoundary" : "[ 图 01 ] 与 [ 图 02 ] 为 Nike 官方英文全球素材（official-media），画内文字、排版及战绩条均据本机原图逐字核对；中国区三阶段中文海报、大屏落地及门店 T 恤改字据数英、SocialBeta、界面与 CBNData 交叉确认，本机缺中文原图且未公开排期与花费。2026 美网赛况出自官网，次日海报来自体育媒体转述。售罄反馈源自记者与店员观察，不证增量销量或品牌溢价；舔球拍与女篮讨论属局部舆情。同期竞品节点据公开报道核实，缺赞助金额与转化数据。",
+  "id" : "insight-1f976fc53fa8",
+  "openQuestions" : [
+    "赛前态度海报，要不要提前把“奖牌”说破：看 [ 图 01 ] 英文版只说 ONE SOUVENIR，中文版却直接写明“只有奖牌”。我更偏英文版的留白——没点破具体物件，即便止步四强也能体面转场；但中文版把野心直接挑明，放在微博和街头大屏上确实更有抓人的一口气。如果由你拍板本地化文案，会选留余地还是把话说满？",
+    "非头牌品牌遇上大赛，该押赛前态度还是老实做赛后承接：我倾向非头牌、缺长期竞技资产的品牌别盲目模仿 Nike 赛前放狠话——赢了容易替运动品类打工，输了反倒背上押错宝的舆论账；像霸王茶姬那样提前半年签对人、夺冠后拿确定性消费福利接住热度，赔率其实更稳。但也有人觉得赛后祝贺太同质化、不押赛前根本冒不了头。换作你操盘一个腰部消费品牌，预算会押哪一边？"
+  ],
+  "question" : "奥运赞助多半只敢在赛后贴祝贺海报，Nike 为什么敢在赛前就替郑钦文把野心写满？要是押错了赛果，这套写法还接得住吗？",
+  "revision" : "v2-r2",
+  "sections" : [
+    {
+      "paragraphs" : [
+        "研究这组案例，第一步不是背金句，而是打开原图把两套物料的身份拆开。网上传得最广的三句中文海报，和 Nike 官方新闻中心发出的两张英文全球图并非同一套素材，后者面向全球媒体分发，不能拿来冒充中国街头实拍。",
+        "先看 [ 图 01 ]。左半边是郑钦文高反差黑白侧脸，目光盯向画外，球拍框与拍线切入前景，大号黑钩斜划过颈部与拍面；右半黑底排着白字 `THERE’S ONLY / ONE SOUVENIR / I WANT FROM / PARIS.`，底栏压 `QINWEN`、`Just Do It.` 与 `ZHENG`。",
+        "细看能发现两处二手复盘常漏掉的细节。第一，[ 图 01 ] 英文原句全程没提“medal”或“gold”，把“唯一纪念品”留给球拍、神情和奥运语境去补全；中国区赛前海报则把话挑明了，直接写“想带走的巴黎纪念品，只有奖牌”。两地措辞一隐一显，已经不是简单的直译关系。",
+        "第二处藏在夺冠后的 [ 图 02 ] 里。它不是单纯的大字喜报，而是信息图与肖像叠在一起的官方物料：右侧黑白肖像里，郑钦文双手握住白色拍柄抬至肩前、目光直视镜头，右上角和胸前各有耐克钩；左侧黑底上是橙红大字 `WINNING IS ALWAYS THE ANSWER.` 和她谈心里“一团火”的四行引语。",
+        "最耐看的是中下部从底到顶排开的五条战绩横条。法网 32 强、柏林站 16 强与温网首轮出局（R128，官方原图还将 Wimbledon 拼作 `WIMBELDON`）缩在左半黑底或刚越过中缝，直到巴勒莫夺冠和最上面那条鲜红的罗兰·加洛斯金牌长条，才一路拉穿画面压过人物手臂。",
+        "**翻完两张原图我才意识到，这句“胜利会回答一切”之所以不空，是因为它没藏住两个月前在同一片红土输掉的 32 强和温网一轮游。**"
+      ],
+      "sourceIds" : [
+        "nike-official-gold",
+        "nike-official-paris-image",
+        "nike-official-winning-image",
+        "nike-digitaling-posters",
+        "nike-jiemian-field"
+      ],
+      "title" : "先拆两张原图：英文全球包和中文海报不是同一套"
+    },
+    {
+      "paragraphs" : [
+        "拆清全球图之后，再看 Nike 中国区在巴黎奥运期间的阶段推进。按数英、SocialBeta 与界面新闻的同期记录，品牌并没有靠一张海报打完全程，而是让每一步物料只承担当前赛程的任务：",
+        "| 比赛节点 | 传播载体 | 核心文案（据公开报道核对） | 这一步完成的任务 |\n|---|---|---|---|\n| 赛前（7 月 19 日企划启动后） | 全球企划短片、官微及北京/上海街头海报 | 想带走的巴黎纪念品，只有奖牌（企划独白另提“如果甘心当第二，那我永远成不了第一”） | 在结果未知时亮明野心，立下待回收的问题 |\n| 晋级决赛（8 月 1 日胜斯瓦泰克） | Nike 官方微博节点海报 | 总有一天？我可等不及 | 击败世界第一后，把“未来可期”拉回只差一场的当下 |\n| 夺冠（8 月 3 日胜维基奇） | 官微及北京三里屯、上海淮海中路大屏 | 胜利，会回答一切 | 不再重复“想赢”，让金牌本身回答此前起伏与质疑 |\n| 夺冠后零售承接 | Nike 线上渠道与线下指定门店定制 T 恤 | 将 T 恤印字由“奖牌”改为“金牌” | 把赛前街头宣言变成观众能花钱穿走的实体纪念品 |",
+        "把四步串起来读，能看清它和普通系列海报的差别。很多品牌做节点追踪，只是换张新照片再重复一遍“加油”或“冠军”；Nike 这四步每次都在推进新信息，先说想要什么，再说不愿等，接着让结果作答，最后把一句话落进可购买的商品里。",
+        "行业复盘里常把“奖牌改金牌”混写成夺冠海报改字，其实这处细节主要落在零售端的定制 T 恤上。界面新闻记录了门店现场印制与电商同款一度售罄，郑钦文本人也在微博晒金牌写下“带走了最想要的巴黎纪念品”。**官号跟节奏、大屏造事件、T 恤接消费，再加上运动员本人接话，赛前那句宣言才算真正落地。**",
+        "两年后的 2026 年美网，这套写法多了一道低谷考题。郑钦文右肘手术后从资格赛连赢三场打进正赛，9 月 5 日第三轮对凯斯决胜盘 0 比 5 落后连追七局逆转；次日体育报道收录的耐克黑白海报把时间拨回她还没有世界排名的时候，写“通往胜利的路，没有一条是直路”。先承认跌落，再谈相信，延续的依然是同一个人的处境。"
+      ],
+      "sourceIds" : [
+        "nike-digitaling-posters",
+        "nike-jiemian-field",
+        "nike-socialbeta-series",
+        "nike-cbndata-campaign",
+        "usopen-return-2026",
+        "nike-return-report-2026"
+      ],
+      "title" : "四步跟着赛程改写同一个人，最后用 T 恤收口"
+    },
+    {
+      "paragraphs" : [
+        "把镜头拉回 2024 年 8 月 3 日的北京三里屯，就能明白 Nike 这一步为什么稀缺。同一片商圈的大屏上，夺冠后亮着 Nike 的“胜利，会回答一切”；而在决赛开打前的白天，另一家奥运赞助商伊利测试多版本预案广告时，大屏意外提前露出了“祝贺郑钦文摘银”和“祝贺孙颖莎夺金”。",
+        "伊利当晚和次日连发两次致歉公告，解释那是技术团队提前测试复杂动画所致。这事暴露了奥运营销最普遍的困局：绝大多数赞助商在比赛结束前无话可说，只能偷偷备好“夺金”“摘银”几套模板，等哨声一响比谁贴得快。",
+        "把同届其他赞助商摆在旁边，这种分野更清楚。蚂蚁集团 2022 年 8 月签她做“追光大使”，霸王茶姬 2024 年 4 月 26 日签她做首位“健康大使”，卡位眼光都很准，但在传播动作上仍以赛后福利和祝贺承接为主——霸王茶姬 2024 年巴黎奥运夺冠前后借势送出免单券，2026 年 10 月 12 日中网夺冠后再推出全场“买一送一”兑现消费热潮，两次都落在明确赛果之后。",
+        "就算是运动赛道内部，安踏靠中国奥委会“冠军龙服”和多支国家队打领奖台阵地曝光，李宁靠乒乓、跳水、射击三支梦之队做“以我为名”的情绪绑定，在关键赛果落地时同样绕不开赛后冠军祝贺这一标准动作。",
+        "换个牌子，赛前其实很难替郑钦文说出“只有奖牌”。在我看，Nike 能把话说到赛前，背后压着两笔旁人补不齐的旧账：早在 2015 年全国青少年网球赛，它就签下了 13 岁的郑钦文。九年陪伴在前，[ 图 02 ] 里她那句“把心里的火用在对手身上”，听起来才不像临时包装的人设。",
+        "更早的铺垫还在李娜身上。1997 年签下 15 岁的李娜，陪过 2011 法网与 2014 澳网，2014 年 9 月退役时打出“要做就做出头鸟”，还在上海园区命名了“李娜大楼”。**前十年把锋芒说成了品牌自己的口音，十年后再替郑钦文在赛前写野心，观众才不会出戏。**"
+      ],
+      "sourceIds" : [
+        "nike-official-gold",
+        "nike-official-winning-image",
+        "yili-sanlitun-apology-2024",
+        "chagee-paris-2024",
+        "chagee-ant-olympics-2024",
+        "anta-lining-paris-2024",
+        "nike-lina-2014",
+        "nike-zheng-2015-signing"
+      ],
+      "title" : "同在三里屯大屏，为什么多数品牌只敢写赛后祝贺"
+    },
+    {
+      "paragraphs" : [
+        "夺金之后，行业媒体很容易顺着结果把这套海报夸成“神预言”。但如果把视角拉回 2024 年 7 月 19 日启动的同一个《胜者不是谁都能当》企划，会发现这套高调押注一点都不保险，风险甚至就摆在同一届奥运会里。",
+        "同一波本土化海报里，Nike 给当时顶着世界杯亚军光环的中国女篮同样写了极硬的赛前宣言：杨力维“我们只在戴奖牌那一刻低头”、李梦“好胜这习惯，我改不掉”、韩旭“一想到赢，我就不含蓄”；全球线主推的短跑名将莎卡里·理查德森也在女子 100 米决赛屈居银牌。",
+        "等到中国女篮小组出局、止步第 9 名，那些赛前刷屏的狠话在社交平台上立刻显出刺眼的反差。郑钦文一路赢到金牌，才让赛前海报被追认成预言；如果她止步四强甚至提前出局，品牌就得立刻回答怎么接住下半句——而 2024 巴黎奥运公开传播里，并未出现面向失利节点的对等大屏续写。",
+        "更直接的提醒来自 Nike 自己。同样是这支由 W+K 操刀、威廉·达福旁白的主宣传片，上线不久便因一段亚裔面孔女运动员舔乒乓球拍边缘的镜头在微博冲上热搜第一，引来大量不适与批评声浪。我原以为这波案例赢在“敢讲反传统狠话”，把舔球拍风波和郑钦文放在同一周看，想法就变了。",
+        "**脱离真实运动员性格和运动常识的挑衅，连 Nike 自己都会被反噬；狠话从来不是技巧，只有贴住人物在场上真兑现出来的求胜欲，锋芒才立得住。**",
+        "对绝大多数非头牌、缺长期竞技资产的品牌来说，照抄“赛前放狠话 + 赛后改字”有三笔隐性账绕不开：",
+        "- 「命中率账」：13 岁开始批量签苗子，绝大多数合约未必能等到奥运金牌。\n- 「归因与反噬账」：平时讲温情或卖日常消费品的牌子强行喊“不甘第二”，赢了观众未必记住你，输了反倒先背一笔押错宝和功利的舆论账。\n- 「零售承接账」：海报赚来的只是几小时的情绪高峰，Nike 靠核心商圈大屏和门店现印 T 恤把热度接进消费，但单靠阶段性售罄依然证明不了长期复购与品牌溢价。",
+        "没有这三层托底，赛前把话说满，更像拿口碑替自己买一张单边彩票。"
+      ],
+      "sourceIds" : [
+        "nike-winning-campaign-2024",
+        "nike-paddle-controversy-2024",
+        "nike-womens-basketball-2024",
+        "nike-jiemian-field",
+        "nike-socialbeta-series"
+      ],
+      "title" : "拿掉夺金滤镜：同企划里的翻车与学不来的门槛"
+    }
+  ],
+  "sources" : [
+    {
+      "id" : "nike-official-gold",
+      "note" : "品牌一手页面，确认 2024 年 8 月 3 日夺金、运动员引语和官方素材包。它不证明中文系列海报的传播效果。",
+      "publisher" : "Nike Newsroom",
+      "title" : "郑钦文斩获奥运会网球女单金牌",
+      "url" : "https://about.nike.com/zh-Hans/newsroom/releases/qinwen-zheng-wins-olympic-gold-in-womens-singles"
+    },
+    {
+      "id" : "nike-official-paris-image",
+      "note" : "Nike 官方媒体服务器原图。黑白面部和球拍特写配英文巴黎纪念品文案，属于官方全球素材，不能冒充中国户外现场图。",
+      "publisher" : "Nike Media Assets",
+      "title" : "Qinwen Zheng · There’s Only One Souvenir I Want From Paris",
+      "url" : "https://nmp.about.nike.com/originals/about/prod/791af942-2853-4875-950e-1e5179a7ab24/qinwen.jpg"
+    },
+    {
+      "id" : "nike-official-winning-image",
+      "note" : "Nike 官方媒体服务器原图，以比赛轨迹、人物引语和夺金结果组织英文人物素材。与中文“胜利，会回答一切”城市大屏是相关但不同的物料。",
+      "publisher" : "Nike Media Assets",
+      "title" : "Qinwen Zheng · Winning Is Always the Answer",
+      "url" : "https://nmp.about.nike.com/originals/about/prod/1b1ccef0-2c8c-4c1a-9c4a-197c5bacc92a/qinwen-zheng-singles.png"
+    },
+    {
+      "id" : "nike-digitaling-posters",
+      "note" : "行业项目记录，按比赛阶段保存 Nike 官方微博海报及图片，用于核对晋级决赛和夺金两张中文海报的画内字。",
+      "publisher" : "数英",
+      "title" : "NIKE 奥运会海报文案，挡不住想赢的野心",
+      "url" : "https://www.digitaling.com/projects/311590.html"
+    },
+    {
+      "id" : "nike-jiemian-field",
+      "note" : "记者报道，用于核对北京、上海户外点位、赛前海报、夺冠大屏、门店定制 T 恤和电商售罄。店员与售罄信息仍不是独立因果实验。",
+      "publisher" : "界面新闻 / 新浪财经转载",
+      "title" : "商业头条 No.36｜郑钦文：下一站广告女王",
+      "url" : "https://finance.sina.com.cn/jjxw/2024-08-06/doc-inchsrzi6901849.shtml"
+    },
+    {
+      "id" : "nike-socialbeta-series",
+      "note" : "行业案例页，保存四句阶段文案、官方社交原链接和线上线下衔接。标题与“最大赢家、好感度”等评价不作为效果事实。",
+      "publisher" : "SocialBeta",
+      "title" : "NIKE 押宝郑钦文赢麻了！",
+      "url" : "https://socialbeta.com/campaign/22036"
+    },
+    {
+      "id" : "nike-cbndata-campaign",
+      "note" : "用于确认“胜者不是谁都能当”奥运企划、赛前户外和夺冠后 T 恤衔接。涉及市场热度的描述只作报道口径。",
+      "publisher" : "CBNData",
+      "title" : "郑钦文夺冠，赢家不只耐克和霸王茶姬",
+      "url" : "https://www.cbndata.com/information/292947?topic_id=662"
+    },
+    {
+      "id" : "usopen-return-2026",
+      "note" : "赛事官方赛后报道，核实手术后回归、三场资格赛与第三轮逆转。",
+      "publisher" : "US Open / USTA",
+      "title" : "Zheng Qinwen ousts Madison Keys in Round 3, 2026 US Open",
+      "url" : "https://www.usopen.org/amp/en_US/news/articles/2026-09-05/zheng_qinwen_ousts_madison_keys_in_round_3_2026_us_open.html"
+    },
+    {
+      "id" : "nike-return-report-2026",
+      "note" : "核对媒体记录的日期、海报与配文。体育媒体账号发布，并非耐克官号原帖。",
+      "publisher" : "懂球帝 · 凤凰网大风号转载",
+      "title" : "耐克发文力挺郑钦文：通往胜利的路，没有一条是直路",
+      "url" : "https://i.ifeng.com/c/8wBSyTo6vwg"
+    },
+    {
+      "id" : "nike-winning-campaign-2024",
+      "note" : "Nike 官方中文新闻稿，核实 2024 年 7 月 19 日“胜者不是谁都能当”全球企划启幕、威廉·达福旁白及郑钦文入选全球阵容。",
+      "publisher" : "Nike Newsroom",
+      "title" : "观看：伟大的运动员向世界宣告：好胜乃人之常情，无可非议",
+      "url" : "https://about.nike.com/zh-Hans/newsroom/releases/great-athletes-remind-the-world-theres-nothing-wrong-with-wanting-to-win"
+    },
+    {
+      "id" : "nike-lina-2014",
+      "note" : "耐克中国官方媒体中心一手页面，核实 2014 年 9 月 19 日李娜退役致敬企划《要做就做出头鸟》及品牌长期锋芒表达脉络。",
+      "publisher" : "耐克中国媒体中心",
+      "title" : "要做就做出头鸟——耐克以“李娜精神”激励青少年敢为人先",
+      "url" : "https://www.nikeinc.com.cn/html/page-628.html"
+    },
+    {
+      "id" : "nike-zheng-2015-signing",
+      "note" : "财经媒体报道，核实郑钦文 2015 年 13 岁起签约耐克的长期合作起点及商业脉络。",
+      "publisher" : "南方财经网",
+      "title" : "郑钦文一路“fire”：灿烂光芒照亮商业蓝海",
+      "url" : "https://www.sfccn.com/2024/8-6/yOMDE0MDdfMTkzOTYyOA.html"
+    },
+    {
+      "id" : "yili-sanlitun-apology-2024",
+      "note" : "财经媒体快讯，核实 2024 年 8 月 3 日决赛前伊利三里屯大屏测试提前露出“祝贺郑钦文摘银”及 8 月 4 日再次致歉说明。",
+      "publisher" : "21财经",
+      "title" : "户外大屏提前祝贺郑钦文摘银？伊利道歉：实为广告测试",
+      "url" : "https://m.21jingji.com/article/20240804/herald/15dc9c651d6655a87fe6a966ae606f7e.html"
+    },
+    {
+      "id" : "chagee-paris-2024",
+      "note" : "公开媒体报道核验：确认霸王茶姬在 2024 年巴黎奥运郑钦文冲金与夺冠期间即推出免单券互动活动，与 2026 年中网“买一送一”分属两次独立赛事促销。",
+      "publisher" : "赢商网",
+      "title" : "郑钦文夺冠，霸王茶姬巴黎奥运借势送出免单券",
+      "url" : "https://m.winshang.com/news726393.html"
+    },
+    {
+      "id" : "chagee-ant-olympics-2024",
+      "note" : "公开报道核验：核实霸王茶姬 2024 年 4 月 26 日签约郑钦文，以及 2026 年 10 月 12 日中网夺冠后全场“买一送一”活动（另见 IT之家 https://www.ithome.com/0/101/1830.htm）；蚂蚁集团 2022 年 8 月 19 日签约另见腾讯新闻报道（https://news.qq.com/rain/a/20220819A03IJH00）。",
+      "publisher" : "凤凰网大风号",
+      "title" : "霸王茶姬爆单了：郑钦文中网冠军里的代言江湖",
+      "url" : "https://feng.ifeng.com/c/8xAqsTZgT6D"
+    },
+    {
+      "id" : "anta-lining-paris-2024",
+      "note" : "公开报道核验：核实李宁巴黎周期“以我为名”主张与王牌国家队布局；同期安踏“冠军龙服”与领奖台官方权益见虎嗅奥运复盘（https://www.huxiu.com/article/3425057.html）。",
+      "publisher" : "广告门",
+      "title" : "李宁丨以我为名（2024 巴黎周期运动故事片与营销复盘）",
+      "url" : "https://m.adquan.com/creative/detail/355389"
+    },
+    {
+      "id" : "nike-paddle-controversy-2024",
+      "note" : "反方核验报道，核实 2024 年 7 月耐克奥运主片“舔乒乓球拍”镜头登上微博热搜第一并引发广泛不适与批评；属局部舆情争议。",
+      "publisher" : "联合早报",
+      "title" : "Nike全新宣传片在中国惹人议论",
+      "url" : "https://www.zaobao.com.sg/news/china/story20240723-4337414"
+    },
+    {
+      "id" : "nike-womens-basketball-2024",
+      "note" : "反方赛果核验，确认中国女篮巴黎奥运小组赛无缘出线、最终排名第九；同期女篮赛前海报文案已由同案数英项目页与 CBNData 报道交叉印证。",
+      "publisher" : "北京日报 / 京报体育",
+      "title" : "中国女篮确定无缘小组出线 最终排名奥运会第九",
+      "url" : "https://xinwen.bjd.com.cn/content/s66b01d13e4b0e75a1b8fce43.html"
+    }
+  ],
+  "themes" : [
+    "体育营销",
+    "品牌资产",
+    "节点传播"
+  ],
+  "title" : "Nike × 郑钦文：赛前预订纪念品，拿输赢赌下半句",
+  "valueType" : "learnable-play",
+  "visualReferences" : [
+    {
+      "asset" : "nike-qinwen-paris.webp",
+      "displayRights" : "official-media",
+      "label" : "巴黎奥运 · 赛前海报",
+      "observation" : "Nike 英文全球赛前素材（official-media）。黑白侧脸与球拍特写配白字“THERE’S ONLY ONE SOUVENIR I WANT FROM PARIS.”，未提 medal/gold，区别于中国区挑明“只有奖牌”的街头海报。",
+      "observedAt" : "2026-12-03",
+      "sha256" : "5e25b75fdbbc71f85b761b4a179e768f6660538cadf8abeee1c269bdd390b97a",
+      "sourcePageUrl" : "https://about.nike.com/zh-Hans/newsroom/releases/qinwen-zheng-wins-olympic-gold-in-womens-singles",
+      "url" : "https://nmp.about.nike.com/originals/about/prod/791af942-2853-4875-950e-1e5179a7ab24/qinwen.jpg"
+    },
+    {
+      "asset" : "nike-qinwen-gold.webp",
+      "displayRights" : "official-media",
+      "label" : "巴黎奥运 · 夺冠海报",
+      "observation" : "Nike 英文全球夺冠素材（official-media）。信息图与肖像拼合，中下部五条战绩横条自法网 R32、温网 R128（原图拼作 WIMBELDON）一路推进至罗兰·加洛斯奥运金牌。",
+      "observedAt" : "2026-12-03",
+      "sha256" : "7bdb5915ffb30528e1b1c9708aa947e46969b406305c2314380cbb3e2478a328",
+      "sourcePageUrl" : "https://about.nike.com/zh-Hans/newsroom/releases/qinwen-zheng-wins-olympic-gold-in-womens-singles",
+      "url" : "https://nmp.about.nike.com/originals/about/prod/1b1ccef0-2c8c-4c1a-9c4a-197c5bacc92a/qinwen-zheng-singles.png"
+    }
+  ],
+  "webEdition" : {
+    "body" : "赛前放出的全球物料 [ 图 01 ] 上，郑钦文黑白侧脸盯向画外，球拍框斜切前景，右侧四行白字写着只要巴黎的“唯一纪念品”，连“奖牌”二字都没点破。这一笔留白，已经把 Nike 和多数奥运赞助商拉开了距离。\n\n中国区则顺赛程连换四步：赛前街头挑明“只有奖牌”，晋级决赛改写“总有一天？我可等不及”，8 月 3 日夺金大屏落到“胜利，会回答一切”，门店定制 T 恤再把“奖牌”改成“金牌”。比起同日在三里屯误曝“摘银”预案的伊利，它靠的是 2015 年 13 岁签下的九年陪伴和李娜时代攒下的品牌口音。\n\n这套做法绝非稳赚。同企划里中国女篮赛前狠话同样高调，小组出局后反差刺眼；主宣传片的“舔乒乓球拍”镜头更登上热搜引发不适批评与争议。缺长期资产的品牌贸然照搬，赢了未必记名，输了反倒先背一笔舆论账。",
+    "representativeAsset" : "nike-qinwen-paris.webp"
+  }
+}

@@ -1,0 +1,42 @@
+name: Case Nomination (案例提名)
+description: Nominate a marketing, brand, packaging, or spatial design case for the next MKTHOT Issue.
+title: "[Case] "
+labels: ["case-nomination"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        MKTHOT favors craft, concrete trade-offs, and verifiable primary visuals — not routine PR releases or promo posters.
+  - type: input
+    id: brand_campaign
+    attributes:
+      label: Brand & Campaign Name (品牌与活动/作品名)
+      placeholder: "e.g., KFC × Dune 3: The 12th Spice (2026-12)"
+    validations:
+      required: true
+  - type: dropdown
+    id: value_type
+    attributes:
+      label: Proposed Value Type (价值分类)
+      options:
+        - learnable-play (可迁移机制/策略取舍)
+        - interesting-case (高审美 craft / 品牌专属表达)
+        - recordable-error (值得拆解的真实失误或争议)
+        - noteworthy-trend (多品牌验证的行业拐点)
+    validations:
+      required: true
+  - type: textarea
+    id: primary_sources
+    attributes:
+      label: Primary Visual & Official Links (一手出处链接)
+      description: Links to official newsroom pages, uncropped field photos, or credible trade reports.
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: why_worth
+    attributes:
+      label: Why It Matters & One Real Trade-Off (为什么值得研究 + 一处真实代价/盲区)
+      description: What makes this genuinely sharp, and what hidden cost or limitation should we challenge?
+    validations:
+      required: true

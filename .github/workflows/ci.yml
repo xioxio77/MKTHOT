@@ -1,0 +1,47 @@
+name: MKTHOT CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-v2:
+    name: macOS Swift 6 + Node 22 Dual-End Verification
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Swift 6 Native Workbench & Core Tests
+        working-directory: desktop
+        run: swift test --disable-sandbox
+
+      - name: Install app dependencies
+        working-directory: app
+        run: npm install
+
+      - name: Validate V2 Dossiers, Sync Fingerprint, Policy & Unit Tests
+        working-directory: app
+        run: |
+          npm run v2:validate
+          npm run v2:sync
+          npm run test:policy
+          npm run test:v2
+
+      - name: Install site dependencies
+        working-directory: site
+        run: npm ci
+
+      - name: Project, Typecheck, Build (Root & Subpath) & Scan Public Web Artifacts
+        working-directory: site
+        run: |
+          npm run check
+          npm run test:research
+          MKTHOT_BASE_PATH=/MKTHOT/ npm run check

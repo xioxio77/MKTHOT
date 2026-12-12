@@ -1,0 +1,54 @@
+{
+  "edition": "2026-12-12",
+  "cases": [
+    {
+      "file": "nike.json",
+      "id": "insight-1f976fc53fa8"
+    },
+    {
+      "file": "changyanning.json",
+      "id": "insight-b6711ee9b949"
+    },
+    {
+      "file": "hailu.json",
+      "id": "insight-01342f1ebb35"
+    },
+    {
+      "file": "didi.json",
+      "id": "insight-didi-12yr-service-2026"
+    },
+    {
+      "file": "workbuddy.json",
+      "id": "cn-2026-mcdonalds-workbuddy-1024"
+    },
+    {
+      "file": "nike-shanghai-marathon.json",
+      "id": "cn-2026-nike-shanghai-marathon-copy"
+    },
+    {
+      "file": "kfc-dune-12th-spice.json",
+      "id": "gl-2026-kfc-dune-12th-spice"
+    },
+    {
+      "file": "heytea-xiaonaimo-ooh.json",
+      "id": "cn-2026-heytea-xiaonaimo-ooh"
+    },
+    {
+      "file": "999-preheating-subway.json",
+      "id": "cn-2026-999-preheating-subway"
+    },
+    {
+      "file": "mcdonalds-au-mcrib-bib.json",
+      "id": "gl-2026-mcdonalds-mcrib-bib"
+    },
+    {
+      "file": "chagee-zhuanxin-market.json",
+      "id": "cn-2026-chagee-zhuanxin-market"
+    },
+    {
+      "file": "dsg-nelbd-mrt-design.json",
+      "id": "sg-2026-dsg-nelbd-mrt"
+    }
+  ],
+  "leads": []
+}

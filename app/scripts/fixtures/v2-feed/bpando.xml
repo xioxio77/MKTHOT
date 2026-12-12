@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Sanitized design feed</title>
+  <entry>
+    <title>Studio E refreshes a neighbourhood identity</title>
+    <link rel="self" href="https://bpando.org/feed/item-fixture" />
+    <link rel="alternate" href="https://bpando.org/2026/12/fixture-identity/" />
+    <published>2026-12-05T18:20:00-05:00</published>
+    <updated>2099-01-01T00:00:00Z</updated>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;/images/identity.png&quot;&gt;&lt;/figure&gt;</content>
+  </entry>
+</feed>

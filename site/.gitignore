@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/data/*.json
+functions/
+.migration-check/
+
+# Provider-managed local site binding, not frontend source
+*.qoder.site

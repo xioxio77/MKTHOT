@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "mkthot-research-pilot-1",
+  "labelIdentity": "agentReference-not-userGold",
+  "status": "inputs-frozen-not-accepted",
+  "baselineProjectionSha256": "af153329577fd1942eb603873399090e198b6fba54335b1279719035ad155e60",
+  "articles": [
+    {
+      "articleId": "global-2024-cerave-michael-cerave",
+      "baselineRevision": "case-2026-09-05-r6",
+      "baselineContentHash": "bbdbd81f90d1e59bb7ed55fa7a7a65d4d9a83381744f7f311721f3e2794595f2",
+      "proposedTask": "brand-assets",
+      "scenario": "deepDive恢复"
+    },
+    {
+      "articleId": "insight-01342f1ebb35",
+      "baselineRevision": "2026-10-28-r1",
+      "baselineContentHash": "31ef54778366bc1f7ebac79c292b6d49de97ee08b88de61645970257dfa301bd",
+      "proposedTask": "creative-expression",
+      "scenario": "媒介体验与视觉证据"
+    },
+    {
+      "articleId": "insight-b6711ee9b949",
+      "baselineRevision": "2026-10-28-r1",
+      "baselineContentHash": "c770c4dc859a91a9ea92c977ee10198c71cd14bf1dbdf2faa2b32bcdb4adc3aa",
+      "proposedTask": "product-experience",
+      "scenario": "旧拒绝与新证据"
+    },
+    {
+      "articleId": "insight-7b1ee8b76955",
+      "baselineRevision": "2026-10-28-r1",
+      "baselineContentHash": "fafdef3661b7d65a10a9625e2a31aec07db5c7f40b2572beaffb6a1ab0988875",
+      "proposedTask": "creative-expression",
+      "scenario": "品牌动词与用户动作"
+    },
+    {
+      "articleId": "insight-5a85b6686cf3",
+      "baselineRevision": "2026-10-28-r1",
+      "baselineContentHash": "7fe3c0ad2cfdc5ede01e8a27026a9873a13387a14a40ce23506a22a62922fc4c",
+      "proposedTask": "media-distribution",
+      "scenario": "事件与来源日期"
+    },
+    {
+      "articleId": "insight-eca4d3755701",
+      "baselineRevision": "2026-10-28-r1",
+      "baselineContentHash": "6f6a8132fe38492eab2fb0c6e786d186d6b6f53ce691e3d932b8da6554b15f91",
+      "proposedTask": "product-experience",
+      "scenario": "空间关系与视觉显示权"
+    },
+    {
+      "articleId": "insight-fa86e4d926e4",
+      "baselineRevision": "insight-2026-09-05-r6",
+      "baselineContentHash": "f2f549b52fead5c517e794c1788b599737d4632918f13b3275e17d6a221a67c6",
+      "proposedTask": "customer-community",
+      "scenario": "来源错接与版本保留"
+    },
+    {
+      "articleId": "insight-4a8e51112542",
+      "baselineRevision": "2026-09-23-r1",
+      "baselineContentHash": "1854f0c39294921d0018ec62c5db4798a325f758d4ee53a3242d5077114a6ef2",
+      "proposedTask": "growth-measurement",
+      "scenario": "非视觉证据与阶段"
+    },
+    {
+      "articleId": "insight-0e43f49b9274",
+      "baselineRevision": "2026-09-21-r1",
+      "baselineContentHash": "7eca89e55aa5b4831524d2a93bd547a0d010c0074070353ca88834bf61fe4648",
+      "proposedTask": "trust-governance",
+      "scenario": "事件回应时间线"
+    },
+    {
+      "articleId": "insight-e50f3b1f22d7",
+      "baselineRevision": "insight-2026-09-05-r7",
+      "baselineContentHash": "bbdeb97387e1293e4659e8ca6cf99ea672518cd0691605207ba0e2b5e891e728",
+      "proposedTask": "trust-governance",
+      "scenario": "同事件多观点"
+    },
+    {
+      "articleId": "insight-1ce24bdb24e3",
+      "baselineRevision": "2026-10-25-r1",
+      "baselineContentHash": "914104ac21d8b76eede3832e63015732780772f28d4b180aa5ca67aa04467252",
+      "proposedTask": "trust-governance",
+      "scenario": "同事件多观点"
+    },
+    {
+      "articleId": "insight-0d5f186b9e4e",
+      "baselineRevision": "2026-10-28-r1",
+      "baselineContentHash": "ebccdfc0fe66bcebc9be9735dff227dc288a052a87b06fee640759c61036efdd",
+      "proposedTask": "organization-collaboration",
+      "scenario": "非视觉运营机制"
+    }
+  ],
+  "journeys": [
+    {
+      "id": "media-as-message",
+      "query": "让媒介本身兑现品牌主张",
+      "mustInclude": [
+        "insight-01342f1ebb35",
+        "insight-7b1ee8b76955",
+        "insight-b6711ee9b949"
+      ],
+      "mustExclude": [
+        "insight-4a8e51112542"
+      ]
+    },
+    {
+      "id": "ad-control",
+      "query": "AI投放透明度和优化控制",
+      "mustInclude": [
+        "insight-4a8e51112542"
+      ],
+      "mustExclude": [
+        "insight-01342f1ebb35"
+      ]
+    },
+    {
+      "id": "responsibility",
+      "query": "危机回应顺序与责任链",
+      "mustInclude": [
+        "insight-0e43f49b9274",
+        "insight-e50f3b1f22d7"
+      ],
+      "mustExclude": [
+        "insight-eca4d3755701"
+      ]
+    },
+    {
+      "id": "depth",
+      "query": "CeraVe悬念传播的适用条件与反例",
+      "mustInclude": [
+        "global-2024-cerave-michael-cerave"
+      ],
+      "mustExpose": [
+        "marketingQuestion",
+        "conditions",
+        "counterExamples"
+      ]
+    },
+    {
+      "id": "recent-release",
+      "query": "最近一次发布的全部新内容",
+      "expectedCount": 18,
+      "batchIds": [
+        "daily-2026-10-26",
+        "editorial-backfill-2026-10-28"
+      ],
+      "mustSeparateSourceAndCollectionDates": true
+    },
+    {
+      "id": "source-correction",
+      "articleId": "insight-fa86e4d926e4",
+      "mustPreserveId": true,
+      "mustChangeRevision": true,
+      "mustPreserveHistoricalFeedback": true
+    },
+    {
+      "id": "event-link",
+      "articleIds": [
+        "insight-e50f3b1f22d7",
+        "insight-1ce24bdb24e3"
+      ],
+      "mustPreserveBothRoutes": true,
+      "mustGroupWithoutDeleting": true
+    },
+    {
+      "id": "private-roundtrip",
+      "status": "not-run-real-backend-required",
+      "mustVerify": [
+        "owner-write-read-export-restore",
+        "other-account-denied",
+        "old-feedback-version-retained"
+      ]
+    }
+  ]
+}

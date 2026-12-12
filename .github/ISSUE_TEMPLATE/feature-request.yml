@@ -1,0 +1,18 @@
+name: Feature or Domain Adaptation Idea
+description: Suggest a workbench improvement or share how you adapted MKTHOT for another domain.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Research Friction
+      description: What slows down reading, comparing, annotating, or taste calibration?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Design (Keeping Local-First & Zero-Bloat Principles)
+    validations:
+      required: true

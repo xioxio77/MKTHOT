@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Sanitized campaign feed</title>
+    <item>
+      <title>Campaign D: Two-sided poster</title>
+      <link>/campaigns/fixture-two-sided/</link>
+      <pubDate>not-a-date</pubDate>
+      <description><![CDATA[<img src="/uploads/front.jpg"><img src="javascript:blocked">]]></description>
+    </item>
+  </channel>
+</rss>

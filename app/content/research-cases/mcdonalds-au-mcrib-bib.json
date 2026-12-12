@@ -1,0 +1,136 @@
+{
+  "channels": [
+    {
+      "channel": "澳大利亚参与活动麦当劳得来速（Drive-Thru）门店",
+      "finding": "2026 年 11 月中旬随 McRib 限时回归同步在全澳参与得来速门店随餐发放特制牛皮外带纸袋，顾客按袋面虚线即可撕折成胸前围兜，仅限活动期内售完即止。",
+      "sourceIds": [
+        "mcrib-bib-bandt"
+      ]
+    },
+    {
+      "channel": "41 秒科技发布会戏仿短片、社交与 PR 传播",
+      "finding": "代理商 Akcelo 制作暗调大片感发布短片，并同步覆盖社媒、创作者合作、公关媒体与 CRM 会员渠道，用史诗级布光与一本正经的旁白反差放大一张普通牛皮纸袋的幽默感。",
+      "sourceIds": [
+        "mcrib-bib-bandt",
+        "mcrib-bib-aotw"
+      ]
+    },
+    {
+      "channel": "真实车内穿戴率与销量拉动",
+      "finding": "公开报道未披露本次 McRib 回归期间特制纸袋总印量、顾客在车内实际撕折穿戴比例或较往年回归的销量增幅（存在实际使用率与转化缺口）。",
+      "sourceIds": []
+    }
+  ],
+  "contentHash": "21bb3d482ea9f93d339ab487a0f1266b3c596dbf75b6445616d67d2593dcbdcc",
+  "dek": "不回避 McRib 酱汁太满、车里吃必滴脏衣服的吐槽，麦当劳澳洲只在外带纸袋上加几道撕折虚线，就把它变成了自带幽默感的围兜。",
+  "evidenceBoundary": "本案依据 2026 年 11 月 18 日 B&T 首发报道（含麦当劳澳洲菜单营销总监 Tobi Fukushima 与 Akcelo CEO Aden Hepburn 原话及官方发布动图提取静帧）核验；麦当劳澳洲官网新闻稿页与 Ads of the World 独立页在本机直访时分别遇 403 限流与挑战壳，未强行绕过，仅通过已可访问媒体与前期核验记录确认基本回归脉络；无纸袋总发放量、真实车内使用率与 McRib 销量增幅公开数据。",
+  "id": "gl-2026-mcdonalds-mcrib-bib",
+  "openQuestions": [
+    "这种“不加 SKU、只改现有耗材”的巧思，到底靠实用赢还是靠好笑赢：我倾向觉得真正让它在全球创意圈被记住的，是“正视自家产品吃相狼狈”的自黑底气加上科技发布会戏仿短片，至于牛皮纸袋到底有几成人真会塞进衣领里，其实是第二位的。你更看重它真能防滴酱，还是看重它零成本制造的社交谈资？",
+    "对比同库的 WorkBuddy × 麦当劳 1024，两地麦当劳完全是两种创意路数：中国市场借 1024 热点和外部生态做跨界，澳洲市场则老老实实死磕自家单品的“酱汁太多”吐槽。在预算同样克制时，你更偏好往外找跨界搭子，还是往内抠产品体验的毛刺？"
+  ],
+  "question": "把一个天天被扔进垃圾桶的牛皮外带袋拍成苹果发布会新品，麦当劳澳洲怎么靠几条虚线，把“酱汁滴衣服”的差评翻成了品牌加分项？",
+  "revision": "v2-r1",
+  "sections": [
+    {
+      "paragraphs": [
+        "McRib 在麦当劳全球菜单里一直是个奇特的存在：限时回归前，社交媒体上总有一群死忠粉年年催它上架；可真等它回归了，吐槽声又跟着冒出来——长条肉排裹满厚重烧烤酱，在澳大利亚最常见的 **Drive-Thru（得来速车内现吃）**场景里，几乎每咬一口都在考验白 T 恤和裤腿的运气。上一轮上架时，甚至有不少顾客直接抱怨它“酱太多、太容易吃脏”。",
+        "换作常规品牌公关，多半要么悄悄减酱（得罪死忠粉），要么把广告拍得体面克制、假装没人弄脏过衣服。2026 年 11 月 18 日，麦当劳澳洲和创意机构 Akcelo 反过来直接承认了这个狼狈现实，而且没有额外花钱开模做一堆塑料围兜周边，而是盯上了每个得来速顾客手里本来就拿着的那只**普通牛皮外带纸袋**。"
+      ],
+      "sourceIds": [
+        "mcrib-bib-bandt"
+      ],
+      "title": "不给汉堡减酱，也不另印周边：盯上现成的外带纸袋"
+    },
+    {
+      "paragraphs": [
+        "看三张来自官方发布片与产品演示动图的静帧，能感受到这个创意之所以耐看，全靠**“极朴素的结构设计”与“极严肃的镜头语言”之间的反差**：",
+        "- 「袋面结构一目了然」：整只牛皮纸袋在暗调聚光灯下竖立，正面印着带滴酱质感的粗黑 `McRib Bib` 字体，顶部用红圈 `1 / 2 / 3` 标出清晰虚线撕折路径，字体下方甚至印了一张规规矩矩的四步操作框图，底部保留麦当劳标志性红条 [ 图 01 ]。\n- 「把撕牛皮纸拍成科技大秀」：发布片故意戏仿全球顶级科技新品发布会——微距慢镜头紧贴粗糙牛皮纸纤维，拍下沿着红圈 `1 Tear this way` 黑虚线缓缓裂开、纸屑在逆光里浮动的瞬间 [ 图 02 ]；纸袋沿折痕敞开时，甚至打出教堂圣光般的锐利光束 [ 图 03 ]，再配上庄严低沉的旁白。",
+        "Akcelo CEO Aden Hepburn 在新闻稿里留下一句很妙的自嘲：“每隔一代人，总会出现一个彻底改变世界认知的伟大点子。这……显然不是那个点子。但它确实能让 McRib 烧烤酱别滴在你大腿上。”**正是这种把牛皮纸袋当成 iPhone 来拍、拍完又自己戳破泡沫的分寸感，让一只廉价耗材瞬间有了让人会心一笑的 craft 质感。**"
+      ],
+      "sourceIds": [
+        "mcrib-bib-bandt",
+        "mcrib-bib-aotw"
+      ],
+      "title": "把撕纸袋拍出科技发布会光束，反差全在克制自黑"
+    },
+    {
+      "paragraphs": [
+        "把这案子和同库里另一则麦当劳案例「WorkBuddy × 麦当劳 1024」放在一起看，很有意思：前者是借外部科技生态和节日节点做破圈联动，而澳洲这则「McRib Bib」完全是向内挖自家菜单和包装耗材的寸劲。",
+        "但从真实产品与运营视角冷看，它也有两处很实在的局限。一是**牛皮纸的真实穿戴体验未必像大片里那么优雅**：普通外带纸袋偏薄、沿虚线手撕时容易撕歪，在窄小的驾驶座里把刚装过热薯条和汉堡的油纸袋拆开塞进领口，到底有多少人会认真照做而不是顺手扯几张纸巾？公开材料并未给出真实使用率。二是**高度依赖单品强共识**：McRib 在澳洲本就是自带狂热粉丝和“吃相狼狈”老梗的经典回归品，换作一款毫无群众认知的新品汉堡，单纯把纸袋做成围兜，很容易让人摸不着头脑。"
+      ],
+      "sourceIds": [
+        "mcrib-bib-bandt",
+        "mcrib-bib-workbuddy-ref"
+      ],
+      "title": "纸袋围兜的现实边界：好用还是好看？"
+    }
+  ],
+  "sources": [
+    {
+      "id": "mcrib-bib-bandt",
+      "note": "澳大利亚营销行业媒体一手首发报道（2026-11-18），记录完整创意背景、得来速投放渠道、麦当劳澳洲与 Akcelo 双方高管原话及完整主创名单，并嵌有两段官方产品与撕折演示动图。",
+      "publisher": "B&T Australia",
+      "title": "Akcelo & McDonald's Unveil The McRib Bib With Piss-Take Cinematic Launch Film",
+      "url": "https://www.bandt.com.au/akcelo-mcdonalds-unveil-the-mcrib-bib-with-piss-take-cinematic-launch-film/"
+    },
+    {
+      "id": "mcrib-bib-aotw",
+      "note": "国际创意作品归档页，记录车内穿戴场景与全球案例收录；本机静态直访遇挑战壳未抓取正文，仅作规范作品出处索引。",
+      "publisher": "Ads of the World",
+      "title": "McDonald's Australia: The McRib Bib",
+      "url": "https://www.adsoftheworld.com/campaigns/mcrib-bib"
+    },
+    {
+      "id": "mcrib-bib-workbuddy-ref",
+      "note": "同库麦当劳跨市场对照案例（cn-2026-mcdonalds-workbuddy-1024），用于比较麦当劳在不同区域市场对外跨界与向内挖产品痛点的两种创意路径。",
+      "publisher": "腾讯云开发者社区",
+      "title": "麦当劳 1024 × WorkBuddy 联名对照参考",
+      "url": "https://developer.cloud.tencent.com/article/2758235?policyId=1004"
+    }
+  ],
+  "themes": [
+    "包装结构",
+    "快餐营销",
+    "自黑幽默",
+    "澳大利亚"
+  ],
+  "title": "麦当劳澳洲 McRib Bib：外带纸袋加道虚线变围兜",
+  "valueType": "interesting-case",
+  "visualReferences": [
+    {
+      "asset": "mcrib-bib-2026-1.png",
+      "displayRights": "local-study",
+      "label": "暗调发布会布光下的 McRib Bib 牛皮纸袋正面",
+      "observation": "官方演示静帧：牛皮纸袋在暗调影棚光下矗立，正面印粗黑滴酱体 McRib Bib，顶部以红圈 1/2/3 与斜向虚线标明撕折路线，下方附四步框图说明，底部保留麦当劳红带。",
+      "observedAt": "2026-12-12",
+      "sha256": "75c16b8be10eeb59a3948d0f89eafd5a3041314bae0478c8b964acf9d39c7d4c",
+      "sourcePageUrl": "https://www.bandt.com.au/akcelo-mcdonalds-unveil-the-mcrib-bib-with-piss-take-cinematic-launch-film/",
+      "url": "https://www.bandt.com.au/information/uploads/2026/11/McRib-Bib_BAG-750x422.gif"
+    },
+    {
+      "asset": "mcrib-bib-2026-2.png",
+      "displayRights": "local-study",
+      "label": "微距慢镜头：沿「1 Tear this way」虚线撕开",
+      "observation": "从官方 82 帧高帧率演示提取的微距静帧：牛皮纸沿黑色粗虚线缓缓裂开，纸纤维在逆光中清晰可见，旁印红底白字圆标 1 与斜体 Tear this way。",
+      "observedAt": "2026-12-12",
+      "sha256": "37ead9af70b7bba3f18afeb9946da9068158fdb98929ed362fac5df644e3fb1d",
+      "sourcePageUrl": "https://www.bandt.com.au/akcelo-mcdonalds-unveil-the-mcrib-bib-with-piss-take-cinematic-launch-film/",
+      "url": "https://www.bandt.com.au/information/uploads/2026/11/McRib-Bib_TEAR.gif"
+    },
+    {
+      "asset": "mcrib-bib-2026-3.png",
+      "displayRights": "local-study",
+      "label": "纸袋沿折痕裂开时的戏仿科技大片光束",
+      "observation": "官方演示后段静帧：撕裂展开的牛皮纸袋在强逆光中透出温暖纸纹与一道锐利白光束，以史诗级新品揭幕摄影反差放大快餐纸袋的荒诞幽默感。",
+      "observedAt": "2026-12-12",
+      "sha256": "ad9564ce5d8ec449c4ac5947ee98327696094cfa0b3b08c5db83cdb45c69e646",
+      "sourcePageUrl": "https://www.bandt.com.au/akcelo-mcdonalds-unveil-the-mcrib-bib-with-piss-take-cinematic-launch-film/",
+      "url": "https://www.bandt.com.au/information/uploads/2026/11/McRib-Bib_TEAR.gif"
+    }
+  ],
+  "webEdition": {
+    "body": "麦当劳澳洲的 McRib 汉堡向来有一群死忠粉，但烤肉酱太厚、在得来速车里一吃就滴脏衣服，也是老毛病。2026 年 11 月回归时，麦当劳和创意机构 Akcelo 没偷偷减酱，也没另做塑料围兜，而是只在现成的外带牛皮纸袋上加了几道虚线和四步图解，撕折两下就能塞进领口当围兜 [ 图 01 ]。\n\n更妙的是反差感：团队用苹果发布会级别的暗调布光和慢动作微距，把纸袋沿「1 Tear this way」裂开纸纤维的过程拍得宛如划时代发明，顺手在新闻稿里自嘲它改变不了世界、但能保住你的裤腿 [ 图 02 ] [ 图 03 ]。\n\n虽然油纸袋在狭小车座里的真实穿戴率未必有多高，但它证明了哪怕不增一条 SKU，正视产品毛刺照样能做出让人记住的包装巧思。",
+    "representativeAsset": "mcrib-bib-2026-1.png"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "mode": "v2-standalone",
+  "publication": "static-public-projection",
+  "site": {
+    "siteDirectory": "../site",
+    "projector": "../site/tools/project-content.mjs",
+    "projectorValidator": "../site/tools/validate-projection.mjs",
+    "projectionFile": "../site/public/data/site-projection.json",
+    "releaseFile": "../site/public/data/release.json"
+  },
+  "editorialAdmission": {
+    "schemaVersion": "mkthot-editorial-admission-1",
+    "mode": "curated",
+    "automaticAdmission": false,
+    "timezone": "Asia/Shanghai"
+  }
+}

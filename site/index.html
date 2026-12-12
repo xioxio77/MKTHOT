@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>MKTHOT V2 · 广告原作与判断</title>
+    <meta name="description" content="营销案例的手机轻阅读。看清原作、判断方法，也看见成立的代价。" />
+    <meta name="theme-color" content="#F5F3EE" />
+    <style>html { background: #F5F3EE } html[data-theme="dark"] { background: #101114; color-scheme: dark }</style>
+    <script>
+      try {
+        if (localStorage.getItem('mkthot-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+          document.querySelector('meta[name="theme-color"]').content = '#101114';
+        }
+      } catch {}
+    </script>
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

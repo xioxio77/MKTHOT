@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>脱敏品牌观察</title>
+    <item>
+      <title><![CDATA[ 品牌甲把路牌放到转角 ]]></title>
+      <link>https://www.brandstar.com.cn/in-depth/fixture-new/</link>
+      <pubDate>Sat, 05 Dec 2026 20:30:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>摘要</p><img src="/media/turn.jpg">]]></content:encoded>
+    </item>
+    <item>
+      <title>较早案例</title>
+      <link>https://www.brandstar.com.cn/in-depth/fixture-old/</link>
+      <pubDate>2026-12-01</pubDate>
+    </item>
+  </channel>
+</rss>

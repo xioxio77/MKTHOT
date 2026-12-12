@@ -1,0 +1,161 @@
+{
+  "channels": [
+    {
+      "channel": "全美参与门店限定套餐（12th Spice Meal）",
+      "finding": "2026 年 11 月 30 日起在全美参与门店限量发售，包含 3 或 4 条原味鸡柳、秘方薯条、需顾客亲手拆撒摇匀的第 12 种香料包、两份肉桂馅甜点 Treats of Arrakis 及附保罗蓝眼收藏杯的 Fremen Blue Lemonade，媒体报道终端价约 13.99–15.29 美元。",
+      "sourceIds": [
+        "kfc-dune-hypebeast",
+        "kfc-dune-attractions",
+        "kfc-dune-ign"
+      ]
+    },
+    {
+      "channel": "洛杉矶单一主题改装旗舰门店",
+      "finding": "位于洛杉矶 1244 S. La Brea Ave. 的 KFC 门店被彻底改装：屋顶耸立巨型沙虫 Shai-Hulud，门头山德士上校双眼点亮弗雷曼蓝光，承担线下视觉地标与社媒自传播引爆点。",
+      "sourceIds": [
+        "kfc-dune-hypebeast",
+        "kfc-dune-ign"
+      ]
+    },
+    {
+      "channel": "社媒抽奖周边与电视短片",
+      "finding": "晶牙匕叉勺 Cryspork 与沙虫震击器 Spice Thumper 仅通过 KFC 社媒抽奖极少量释出，不随餐售卖；另配电视广告短片让山德士上校穿越厄拉科斯沙丘寻觅香料。",
+      "sourceIds": [
+        "kfc-dune-hypebeast",
+        "kfc-dune-attractions"
+      ]
+    },
+    {
+      "channel": "实际销售拉动与复购数据",
+      "finding": "截至 2026-12-12 尚未公开本次联名对 KFC 美国同店客流、套餐售罄速度或社媒抽奖参与量的独立实证数据（存在商业效果缺口）。",
+      "sourceIds": []
+    }
+  ],
+  "contentHash": "2fb1075291f315c56206028d4ad276221ca6e9ddeea0f49488e10704bad85b98",
+  "dek": "不往炸鸡桶上硬贴电影剧照，KFC 抓住自身“11 种秘制香料”与《沙丘》命脉“美琅脂”的唯一交点，首次破戒端出第 12 种香料。",
+  "evidenceBoundary": "本案依据 2026 年 11 月 30 日至 12 月 1 日 Hypebeast、IGN 与 Attractions Magazine 对 KFC 美国及华纳兄弟官方新闻稿的同步报道与官方配图核验（含 KFC 美国 CMO Melissa Cash 与华纳兄弟高管 Julie Moore 原话、洛杉矶门店门牌地址与上映节点）；套餐售价区间 13.99–15.29 美元转引自 Brand Eating 公开报道索引，因该站实测返回 429 限流未直读全文；缺本次联名的实际销量、社媒自然传播量与门店改装成本数据。",
+  "id": "gl-2026-kfc-dune-12th-spice",
+  "openQuestions": [
+    "拿品牌最神圣的“祖传铁律”做一次限定破戒值不值：我挺佩服这次拿“11 种香料”破戒的胆子，但这种牌本质上只能打一次，打多了秘方神话就会稀释。如果是你掌舵 KFC，会批准为一部电影动用“第 12 种香料”这个概念吗？",
+    "把最出彩的周边锁进极少量抽奖，是不是在透支普通顾客的期待：海报 C 位是晶牙匕叉勺和沙虫震击器，但进店花十几美元的人只能拿到纸杯和调料包。如果重做一次周边分级，你会把 Cryspork 改成加价必得，还是坚持用极稀缺造 PR 话题？"
+  ],
+  "question": "电影与快餐联名九成沦为“包装换皮”，KFC 怎么靠一包自己手摇的调味粉，让《沙丘3》和炸鸡的结合显得理所当然？",
+  "revision": "v2-r1",
+  "sections": [
+    {
+      "paragraphs": [
+        "好莱坞大片和快餐连锁联名，行业里最常见的偷懒做法就是给汉堡换个颜色、在可乐杯上印张主演剧照，电影下映，合作立刻被人忘干净。2026 年 11 月 30 日，配合丹尼斯·维伦纽瓦三部曲终章《沙丘3》（北美 12 月 18 日上映），KFC 在美国落地了《沙丘》系列史上的首次快餐联名，偏偏跳出了这套敷衍剧本。",
+        "它能一眼让人拍案的地方，是找到了两个看似八竿子打不着的世界之间**唯一真正重合的核心资产——对“香料”的执念**。KFC 讲了七十多年的头号品牌神话，是锁在保险柜里的「11 种秘密香草与香料」；《沙丘》整个宇宙争夺的终极命脉，则是厄拉科斯星球的「美琅脂香料（Spice Melange）」。",
+        "KFC 美国 CMO Melissa Cash 在官方口径里把话挑得很直白：能让肯德基打破 11 种香料铁律的，只有《沙丘》的香料。**这不是贴牌蹭热度，而是主动拿自己最核心的符号资产，跟 IP 做了次对等交换。**"
+      ],
+      "sourceIds": [
+        "kfc-dune-hypebeast",
+        "kfc-dune-attractions"
+      ],
+      "title": "不是包装贴海报，是拿七十年的“11 种香料”破戒"
+    },
+    {
+      "paragraphs": [
+        "更见功力的是，KFC 没有把“第 12 种香料”只停在新闻稿标题里，而是把整个进食流程和三级触点全拆成了可触摸的道具 [ 图 01 ]：",
+        "- 「把世界观落进手摇动作」：这包由温热肉桂（呼应原著中香料带肉桂香的设定）、芳香辣椒与咸鲜底料拼出的调味粉，**故意不在后厨提前裹好**，而是印成深蓝金属色 `12 SPICE` 独立小袋，让顾客自己撕开撒进鸡柳和薯条盒、盖盒摇匀 [ 图 03 ]——用零额外成本的互动，把“谁掌控香料”演成餐桌仪式。\n- 「全菜单无废笔」：甜点 Treats of Arrakis 是肉桂馅炸糕，饮品 Fremen Blue Lemonade 做成冰蓝色树莓柠檬水，配弗雷曼蓝眼保罗收藏杯，直接吃透原著符号。\n- 「单店奇观 + 极稀缺硬件」：洛杉矶 `1244 S. La Brea Ave.` 门店屋顶直接破出一只巨型沙虫 Shai-Hulud，连左侧招牌上的山德士上校都被点亮了一双弗雷曼蓝眼 [ 图 02 ]；社媒端则放出以弗雷曼圣刃晶牙匕为原型的叉勺 `Cryspork` 和沙虫震击器 `Spice Thumper` 抽奖，精准击中硬核影迷。"
+      ],
+      "sourceIds": [
+        "kfc-dune-hypebeast",
+        "kfc-dune-ign",
+        "kfc-dune-attractions"
+      ],
+      "title": "从后厨不替你撒粉，到上校点亮蓝眼睛"
+    },
+    {
+      "paragraphs": [
+        "拿这次联名和 2024 年《沙丘2》最出圈的 AMC 沙虫爆米花桶放在一起看，能看清两种完全不同的电影营销逻辑：",
+        "| 维度 | 2024 AMC 沙虫爆米花桶 | 2026 KFC 第 12 种香料套餐 |\n|---|---|---|\n| 核心切口 | 荒诞猎奇的实体塑料容器，靠视觉冲击引爆全网玩梗 | 改写品牌祖传配方叙事，把 IP 织进食物风味与吃法 |\n| 参与门槛 | 仅限影院渠道且迅速断货，二级市场高溢价 | 全美门店可买常规套餐（收藏杯随餐得），极稀缺硬件另走抽奖 |\n| 品牌归属 | 记忆点主要留在“沙丘沙虫梗”和影院周边 | 强绑定 KFC 自身的“11 种香料”与山德士上校资产 |",
+        "AMC 那次赢在视觉奇观与梗文化，但几乎谁家影院都能造一个怪桶；KFC 这次把联名拧进了自己的核心品牌资产里，换作麦当劳或汉堡王根本抄不走——这就是华纳高管所说的“只有 KFC 能成立的连接”。"
+      ],
+      "sourceIds": [
+        "kfc-dune-attractions",
+        "kfc-dune-hypebeast"
+      ],
+      "title": "和 2024 年 AMC 沙虫爆米花桶比，赢在不可替代"
+    },
+    {
+      "paragraphs": [
+        "但把这案子往深处算，两笔隐性代价同样不能装没看见。",
+        "第一笔是**“祖传资产破戒”的一次性消耗**。11 种秘密香料之所以值钱，全靠几十年纹丝不动；破一次戒叫惊喜，破第二次就会变成廉价营销套路。第二笔是**宣传主视觉和门店实际拿到手的落差**：看官方全家福 [ 图 01 ]，最抓眼球的其实是前景那把骨柄晶牙匕叉勺和右侧巨型沙虫震击器，但普通顾客花十几美元进店买到的只是鸡柳盒、调料包和纸杯，两件镇场硬周边全被锁在极小概率的社媒抽奖里。",
+        "**好联名能靠概念破圈，但把最高光道具全留在 PR 样片与极少数中奖者手里，普通进店顾客会不会觉得“货不对板”，是这类大制作联名绕不开的现实风险。**"
+      ],
+      "sourceIds": [
+        "kfc-dune-attractions",
+        "kfc-dune-ign"
+      ],
+      "title": "破戒牌只能打一次，以及主图与到手的落差"
+    }
+  ],
+  "sources": [
+    {
+      "id": "kfc-dune-hypebeast",
+      "note": "一手行业媒体发布记录（2026-12-01），确认第 12 种香料风味构成、手摇吃法、CMO Melissa Cash 原话、洛杉矶门店具体地址与官方宣传图及门店实拍。",
+      "publisher": "Hypebeast",
+      "title": "KFC x 'Dune: Part Three' Special Menu Announcement",
+      "url": "https://hypebeast.com/2026/12/kfc-dune-part-three-special-menu-announcement"
+    },
+    {
+      "id": "kfc-dune-attractions",
+      "note": "一手报道（2026-11-30），确认 11 月 30 日全美上市节点、KFC 与华纳兄弟高管双方完整引言，以及收藏杯随餐可得与 Cryspork / Spice Thumper 仅限抽奖的分层机制。",
+      "publisher": "Attractions Magazine",
+      "title": "KFC reveals ultra-rare 'Dune' collectibles, including a Cryspork",
+      "url": "https://attractionsmagazine.com/kfc-dune-part-three-collectibles-cryspork-spice-thumper/"
+    },
+    {
+      "id": "kfc-dune-ign",
+      "note": "游戏影视垂直媒体一手报道（2026-11-30），交叉确认《沙丘》首次美国本土快餐联名定位、菜单构成与撒粉特写官图。",
+      "publisher": "IGN Southeast Asia",
+      "title": "Dune Gets First Fast-Food Collaboration With KFC, Introducing the Spice of Arrakis to Colonel Sanders' Secret Blend",
+      "url": "https://sea.ign.com/dune-part-three/252582/dune-gets-first-fast-food-collaboration-with-kfc-introducing-the-spice-of-arrakis-to-colonel-sanders"
+    }
+  ],
+  "themes": [
+    "IP联名",
+    "产品体验",
+    "线下装置",
+    "美国"
+  ],
+  "title": "KFC ×《沙丘3》：破七十年秘方戒，端出第12种香料",
+  "valueType": "learnable-play",
+  "visualReferences": [
+    {
+      "asset": "kfc-dune-2026-1.jpg",
+      "displayRights": "local-study",
+      "label": "第 12 种香料联名套餐与限定周边全家福",
+      "observation": "官方陈列图：左为印有 DUNE PART THREE 与 TASTE THE 12TH SPICE 的鸡柳薯条盒，前排为骨柄银雕晶牙匕叉勺 Cryspork 与肉桂炸糕，中后为蓝眼保罗收藏杯、深蓝金属色 12 SPICE 调味包及 KFC 浮雕沙虫震击器。",
+      "observedAt": "2026-12-12",
+      "sha256": "41bd9fb22f0302b76f51a36f5f681d9c8af3b685177a78f9970c37aafd0454b2",
+      "sourcePageUrl": "https://hypebeast.com/2026/12/kfc-dune-part-three-special-menu-announcement",
+      "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2FKFC-Dune-Part-Three-Special-Menu-Announcement-1.jpg?q=90&w=800&cbr=1&fit=max"
+    },
+    {
+      "asset": "kfc-dune-2026-2.jpg",
+      "displayRights": "local-study",
+      "label": "洛杉矶沙虫破顶主题门店实拍",
+      "observation": "洛杉矶 1244 S. La Brea Ave. KFC 门店日间实景：屋顶立起巨型张口沙虫 Shai-Hulud，左侧红白条招牌上的山德士上校双眼改亮弗雷曼蓝光，三扇橱窗挂满 12TH SPICE 海报。",
+      "observedAt": "2026-12-12",
+      "sha256": "24c55e9a0d7a23dc8b8ec0047f71d9572a2972cb968c2c8782ecc56402e16372",
+      "sourcePageUrl": "https://hypebeast.com/2026/12/kfc-dune-part-three-special-menu-announcement",
+      "url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2FKFC-Dune-Part-Three-Special-Menu-Announcement-2.jpg?q=90&w=800&cbr=1&fit=max"
+    },
+    {
+      "asset": "kfc-dune-2026-3.jpg",
+      "displayRights": "local-study",
+      "label": "手撕第 12 种香料包现撒特写",
+      "observation": "动作特写图：手撕深蓝波纹 12TH SPICE 调味包将肉桂红褐香料粉直接撒向炸鸡柳与薯条，左侧为冰蓝 Fremen Blue Lemonade 及保罗收藏杯（底印 IN THEATERS DECEMBER 18）。",
+      "observedAt": "2026-12-12",
+      "sha256": "bc8037fc486e44cb975df7f47527559cfefe81929aa65007920900af0b3126d2",
+      "sourcePageUrl": "https://sea.ign.com/dune-part-three/252582/dune-gets-first-fast-food-collaboration-with-kfc-introducing-the-spice-of-arrakis-to-colonel-sanders",
+      "url": "https://sm.ign.com/t/ign_ap/news/d/dune-gets-/dune-gets-first-fast-food-collaboration-with-kfc-introducing_9jsj.1200.jpg"
+    }
+  ],
+  "webEdition": {
+    "body": "电影和快餐联名九成沦为换个纸杯，但 2026 年 11 月底配合《沙丘3》上映，KFC 在美国交出了一记别人抄不走的解法：它盯住自己讲了七十多年的「11 种秘密香料」与《沙丘》命脉「美琅脂」的唯一交点，破天荒端出了一包「第 12 种香料」 [ 图 01 ]。\n\n落地细节做得很透：肉桂辣椒风味粉故意不在后厨裹好，而是做成深蓝小袋让顾客亲手拆撒进盒摇匀 [ 图 03 ]；洛杉矶门店屋顶直接破出一只巨型沙虫，连门头山德士上校的眼睛都点亮了弗雷曼蓝光 [ 图 02 ]。\n\n不过破戒牌本质上只能打一次，而且海报里最吸睛的晶牙匕叉勺与沙虫震击器全锁在极少量社媒抽奖里，花十几美元进店买套餐的普通顾客只能拿到纸杯与调料包，宣传高光与到手体验之间仍有一道不小的缝隙。",
+    "representativeAsset": "kfc-dune-2026-1.jpg"
+  }
+}

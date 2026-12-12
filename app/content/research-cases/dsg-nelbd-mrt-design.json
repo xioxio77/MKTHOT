@@ -1,0 +1,144 @@
+{
+  "channels": [
+    {
+      "channel": "新加坡地铁东北线全线 17 站站厅（Design Trail）",
+      "finding": "2026 年 11 月 14 日至 12 月 6 日，新加坡设计理事会联合 SBS Transit 在东北线全部 17 座地铁站厅落地图腾与重型机械钢印台，乘客在客服中心领纸质护照集齐 8 枚可抽奖、集齐 17 枚兑限定周边（官网已标注 17 站套组全部兑空）。",
+      "sourceIds": [
+        "dsg-nelbd-official-site",
+        "dsg-nelbd-media-release"
+      ]
+    },
+    {
+      "channel": "两大实体核心展厅（多美歌 Impact Hub 与榜鹅海岸 Innovation Hub）",
+      "finding": "依托 Temasek Shophouse / Plaza Singapura 与 JTC 榜鹅数码园区 Nexus 两大枢纽，集中呈现 50 多个日常设计项目，包括 1:1 包容性地铁车厢原型、Sony Heartbeat Music 与 THE BFF PANTRY 未来食物杂货铺。",
+      "sourceIds": [
+        "dsg-nelbd-official-site",
+        "dsg-nelbd-media-release"
+      ]
+    },
+    {
+      "channel": "展后原型转化与长期公交落地",
+      "finding": "官方材料记录了开幕日近 200 名参与者参加 NELBD Quest 与 17 站周边兑空，但未公开三周总参观人次、总预算，也未说明车厢内的盲杖立槽与触觉吊环是否会正式纳入后续地铁列车改造（存在展后落地缺口）。",
+      "sourceIds": [
+        "dsg-nelbd-media-release"
+      ]
+    }
+  ],
+  "contentHash": "220e030abd4c6c9d7811b54c626e917faba7b90ef508d3243472df69d808bc4d",
+  "dek": "不把设计展锁进美术馆里同行自嗨，新加坡把 50 多个日常设计拆进东北线 17 座地铁站，用实体机械钢印和盲杖槽让路人摸到设计。",
+  "evidenceBoundary": "本案核验自新加坡设计理事会（DesignSingapore Council）官方专题页、2026 年 11 月 14 日官方新闻稿（11 月 18 日刊出，含项目制作方 FARM、合作方 SBS Transit / JTC / Temasek Shophouse 及 Design 2035 规划背景）与三张官方现场摄影；官方专题页直接证实 17 站限定周边套组已「FULLY REDEEMED」；官方新闻稿提及的 50+ 项目完整附录 Annex A 未提供网页直接下载，亦未披露三周总观展人次、政府投入预算及车厢原型在真实地铁线路中的后续量产时间表。",
+  "id": "sg-2026-dsg-nelbd-mrt",
+  "openQuestions": [
+    "商业品牌办线下快闪，最值得从这场政府公共展里偷哪一招：我最服气的是“拒绝扫码、改用重型机械钢印”这个触觉决定——咔哒按下去压出凹凸纹路的仪式感，比手机弹个集章小程序强出十倍。你在做线下品牌动线时，会愿意为这种笨重但极有手感的实体交互多付硬件和运维成本吗？",
+    "把盲杖卡槽和照护座做成 1:1 展厅原型，到底算“真解决问题”还是“漂亮的政策展陈”：如果撤展之后这些毫米级细节没有真正装进下一批日常车厢，这场三周大展会不会也沦为一次高完成度的公关秀？你觉得公共策展和产品落地之间该怎么打分？"
+  ],
+  "question": "大多数设计展都在美术馆里“设计师看设计师”，新加坡如何靠一条 17 站地铁线、一把机械钢印钳和一个盲杖卡槽，把公共设计塞进普通人的日常通勤？",
+  "revision": "v2-r1",
+  "sections": [
+    {
+      "paragraphs": [
+        "全世界办过无数设计周和城市公共展，最常见也最尴尬的通病只有一条：策展团队花大价钱租下美术馆，摆满看不懂的概念模型和满墙理论展板，最后进门的全是同行、学生和媒体，跟外面每天挤地铁的普通市民毫无关系。",
+        "2026 年 11 月 14 日至 12 月 6 日，新加坡设计理事会（DesignSingapore Council）联合本土设计工作室 **FARM**，在「Design 2035」国家规划落地后做了一次彻底换思路的公共实验——**New Everyday Life, By Design（NELBD）**。它干脆把美术馆拆散，直接铺进了运营中的新加坡地铁东北线（North East Line）**全部 17 座车站的站厅**，再在多美歌（Impact Hub）与榜鹅海岸（Innovation Hub）两端设两大核心展厅，把 50 多个回应日常麻烦的真实设计塞进了通勤路人的必经之路上。"
+      ],
+      "sourceIds": [
+        "dsg-nelbd-official-site",
+        "dsg-nelbd-media-release"
+      ],
+      "title": "把美术馆拆散，直接装进 17 座地铁站厅"
+    },
+    {
+      "paragraphs": [
+        "换作常见做法，跨 17 站的打卡动线九成会做成“扫站内二维码、小程序点亮图标”。可看 `NE6 Dhoby Ghaut` 站厅的实拍俯视图，团队偏偏选了最笨重也最让人上瘾的实体方案——**在每座地铁站放一台重型银色机械钢印钳** [ 图 01 ]。",
+        "乘客在任意东北线客服中心领一本深紫色折叠《Design Trail》护照，走到站台图腾前，把护照对准台面轮廓卡槽，双手用力压下金属手柄，纸面上就会“咔哒”压出一枚带站名和几何图形的凹凸钢印（比如 `NE6 Dhoby Ghaut — Design Creates Impact`）。机制也分层得很克制：逛够 8 站就能抽 Grab 券或小礼品，集齐全部 17 站换限定周边套组——截至展期尾声，官网明确标出 17 站限定套组已经 **FULLY REDEEMED（全部兑空）**。**在人人都对扫码集章麻木的时代，用真实物理阻力换回的凹凸触感，本身就是最好的传播钩子。**"
+      ],
+      "sourceIds": [
+        "dsg-nelbd-official-site",
+        "dsg-nelbd-media-release"
+      ],
+      "title": "反扫码的实体上瘾机制：17 座站厅里的重型机械钢印"
+    },
+    {
+      "paragraphs": [
+        "更打动人的是，这场展并没有停在打卡好玩上，而是把“设计如何悄悄照顾普通人”做进了毫米级实物里。把展厅两张现场实拍放大，所有细节都经得起逐字细读：",
+        "- 「1:1 包容性地铁车厢原型（Inclusive Carriage）」[ 图 02 ]：右侧门边装了一条鲜红色立式卡槽，里面稳稳插着一根真实红白盲杖，旁边标牌写着 `The Independent Zone`——把折叠座放在车门旁，正是顺着视障乘客习惯靠门找准下车定位的真实动线；左侧紫色双人座标牌写着 `A Seat For Care`，紧挨着轮椅停靠区，让照护者能坐在被照护者身旁歇一口气；头顶正中一排凸点触觉吊环，则专门回应抓握困难人群的够拉需求。\n- 「把未来食物做成街角杂货铺（THE BFF PANTRY）」[ 图 03 ]：不说教气候变化，而是用红白格子地砖和真实货架搭出一间「Better Food Futurist」杂货铺，顶部标语直白写着“多吃植物、换种蛋白、吃点意想不到的、吃掉边角料”，让带着小孩路过的家长像逛超市一样顺手拿起来看。",
+        "**它没有居高临下教育市民“什么是好设计”，而是先让人坐进那节车厢、摸到那个盲杖槽，自己意识到“原来日常里的一个小别扭是可以被认真改掉的”。**"
+      ],
+      "sourceIds": [
+        "dsg-nelbd-official-site",
+        "dsg-nelbd-media-release"
+      ],
+      "title": "毫米级的人情味：盲杖红槽、照护座与未来杂货铺"
+    },
+    {
+      "paragraphs": [
+        "把这案子放回营销与体验从业者的视角，必须同时交代两层不能照搬的前提。",
+        "一是**极高的公共资源整合门槛**：这次能一口气打通地铁运营方 SBS Transit、工业地主 JTC、淡马锡商厦以及交通部政务部长亲自揭幕，靠的是新加坡国家设计机构的强统筹力；商业品牌想学它的思路，学不来“包下 17 座地铁站”，但完全能偷走它**“用重触觉物理交互替代扫码”**和**“把抽象主张做成 1:1 可坐可摸的日常切片”**这两条设计原则。二是**撤展后的真实转化悬念**：12 月 6 日三周展期结束后，那节让人交口称赞的包容性车厢原型里，盲杖卡槽和触觉吊环有多少能真正通过轨交验收装进日常列车，官方尚未公布时间表——设计展最怕的，永远是展期里好评如潮，展后日常依旧照旧。"
+      ],
+      "sourceIds": [
+        "dsg-nelbd-media-release",
+        "dsg-nelbd-official-site"
+      ],
+      "title": "商业团队偷什么，以及三周撤展后的真正考题"
+    }
+  ],
+  "sources": [
+    {
+      "id": "dsg-nelbd-official-site",
+      "note": "官方活动专题页，确认 2026-11-14 至 12-06 展期、东北线 17 站与两大核心展厅规则、8 站/17 站钢印兑换机制及 17 站周边已全部兑空（FULLY REDEEMED）状态。",
+      "publisher": "DesignSingapore Council",
+      "title": "New Everyday Life, By Design (NELBD) Official Microsite",
+      "url": "https://designsingapore.org/nelbd/"
+    },
+    {
+      "id": "dsg-nelbd-media-release",
+      "note": "官方新闻稿（2026-11-14 发布、11-18 上线），确认设计制作方 FARM、合作方 SBS Transit / JTC / Temasek Shophouse、50+ 项目规模、Design 2035 规划背景及三张官方现场摄影。",
+      "publisher": "DesignSingapore Council",
+      "title": "DesignSingapore Council launches a first-of-its-kind design journey across 17 North East Line MRT stations",
+      "url": "https://designsingapore.org/news/designsingapore-council-launches-a-first-of-its-kind-design-journey-across-17-north-east-line-mrt-stations/"
+    }
+  ],
+  "themes": [
+    "公共设计",
+    "线下动线",
+    "城市策展",
+    "新加坡"
+  ],
+  "title": "新加坡地铁 17 站设计展：把美术馆拆进通勤钢印里",
+  "valueType": "interesting-case",
+  "visualReferences": [
+    {
+      "asset": "dsg-nelbd-2026-1.jpg",
+      "displayRights": "local-study",
+      "label": "东北线 NE6 多美歌站重型机械钢印台俯拍",
+      "observation": "官方现场摄影：参观者按压银色金属钢印手柄在紫色折叠 Design Trail 手册上压出凹凸印记，左侧台面标示 NE6 Dhoby Ghaut — Design Creates Impact 及对齐指引，手册清晰列出东北线各站几何标。",
+      "observedAt": "2026-12-12",
+      "sha256": "3d0bedabd3c8ace394b7338c3f85fce8f3dd24181dea4b334141794bcca7e3f0",
+      "sourcePageUrl": "https://designsingapore.org/news/designsingapore-council-launches-a-first-of-its-kind-design-journey-across-17-north-east-line-mrt-stations/",
+      "url": "https://designsingapore.org/wp-content/uploads/2026/11/20261114_NELBD_INSTALLATIONRUSH_DAV3624_26.jpg"
+    },
+    {
+      "asset": "dsg-nelbd-2026-2.jpg",
+      "displayRights": "local-study",
+      "label": "1:1 包容性地铁车厢原型（盲杖槽与照护座）",
+      "observation": "官方现场摄影：右侧车门旁设红色立式卡槽插放真实红白盲杖，墙牌说明 The Independent Zone 折座设计；左侧紫色双座旁设轮椅位与 A Seat For Care 标牌；顶部垂挂凸点触觉吊环。",
+      "observedAt": "2026-12-12",
+      "sha256": "a71b7931a7a71585fc004a26cf6c8d403a80836567b89f071799ab1c103768fb",
+      "sourcePageUrl": "https://designsingapore.org/news/designsingapore-council-launches-a-first-of-its-kind-design-journey-across-17-north-east-line-mrt-stations/",
+      "url": "https://designsingapore.org/wp-content/uploads/2026/11/20261114_NELBD_INSTALLATIONRUSH_DAV3472_17.jpg"
+    },
+    {
+      "asset": "dsg-nelbd-2026-3.jpg",
+      "displayRights": "local-study",
+      "label": "THE BFF PANTRY 未来食物杂货铺展区",
+      "observation": "官方现场摄影：红白格地砖杂货铺展区，上方 frieze 印 Eat Your Plants / Eat Other Protein / THE BFF PANTRY / Eat Your Scraps，市民与孩童现场浏览可持续食材与未来食品包装原型。",
+      "observedAt": "2026-12-12",
+      "sha256": "86cf0bd86f268bb927927e270702da9095ff235218f506e1aeed6eaa12412a1f",
+      "sourcePageUrl": "https://designsingapore.org/news/designsingapore-council-launches-a-first-of-its-kind-design-journey-across-17-north-east-line-mrt-stations/",
+      "url": "https://designsingapore.org/wp-content/uploads/2026/11/Better-Food-Futurists-Pantry.jpg"
+    }
+  ],
+  "webEdition": {
+    "body": "设计展常掉进“美术馆里同行看同行”的怪圈。2026 年 11 月 14 日至 12 月 6 日，新加坡设计理事会联合工作室 FARM 反其道而行，把 50 多个日常设计拆进了地铁东北线全部 17 座站厅和两座枢纽，让通勤路人每天撞见设计。\n\n全线没用敷衍的扫码打卡，而是在每站装了重型银色机械钢印钳，按压纸质护照压出凹凸站徽，集齐 17 站的限定周边最终被领空 [ 图 01 ]。展厅里的 1:1 包容性车厢把细节抠到了毫米级：车门旁留出插放红白盲杖的立式红槽，紫色照护座紧邻轮椅位，头顶垂挂触觉吊环 [ 图 02 ]。\n\n商业品牌学不来官方包下整条地铁线的资源，但用重触觉物理互动替代扫码、把抽象主张落成可坐可摸的日常切片，依然值得记进方法库。",
+    "representativeAsset": "dsg-nelbd-2026-1.jpg"
+  }
+}

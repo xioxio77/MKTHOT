@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "mkthot-learning-contract-1",
+  "status": "pilot-contract-not-production-taxonomy",
+  "purpose": "M0合同：先在跨领域试点验证，再迁移全部内容。旧四类价值不变；本文件不覆盖现行正文和分类。",
+  "tasks": [
+    {
+      "id": "brand-assets",
+      "label": "品牌定位与资产",
+      "aliases": [
+        "品牌定位",
+        "品牌资产",
+        "品牌叙事",
+        "品牌焕新"
+      ]
+    },
+    {
+      "id": "creative-expression",
+      "label": "创意表达与内容",
+      "aliases": [
+        "创意表达",
+        "文案",
+        "视觉表达",
+        "内容创意"
+      ]
+    },
+    {
+      "id": "media-distribution",
+      "label": "媒介渠道与分发",
+      "aliases": [
+        "媒介策略",
+        "媒介创意",
+        "渠道分发"
+      ]
+    },
+    {
+      "id": "product-experience",
+      "label": "产品零售与体验",
+      "aliases": [
+        "产品体验",
+        "门店体验",
+        "空间设计",
+        "场景营销"
+      ]
+    },
+    {
+      "id": "customer-community",
+      "label": "用户社区与关系",
+      "aliases": [
+        "用户运营",
+        "社区营销",
+        "个性化",
+        "产品回流"
+      ]
+    },
+    {
+      "id": "growth-measurement",
+      "label": "增长投放与测量",
+      "aliases": [
+        "测量与归因",
+        "投放增长",
+        "投放透明度"
+      ]
+    },
+    {
+      "id": "organization-collaboration",
+      "label": "组织流程与合作",
+      "aliases": [
+        "营销组织",
+        "营销运营",
+        "代理商协同"
+      ]
+    },
+    {
+      "id": "trust-governance",
+      "label": "信任治理与危机",
+      "aliases": [
+        "危机回应",
+        "舆情危机",
+        "责任链",
+        "内容审核"
+      ]
+    }
+  ],
+  "researchTracks": [
+    "continuous-observation",
+    "topic-research",
+    "classic-library"
+  ],
+  "readingForms": [
+    "brief",
+    "creative-reference",
+    "case-study",
+    "synthesis"
+  ],
+  "timeAxes": {
+    "eventOccurredAt": "现实事件日或区间，未知为null",
+    "sourcePublishedAt": "原始来源发布；更新另记",
+    "collectedAt": "首次取得材料，后续读取另记observedAt",
+    "editorialPublishedAt": "首次进入正式阅读版本的真实时间"
+  },
+  "verificationTime": "lastVerifiedAt is evidence metadata, not a replacement publication date",
+  "datePrecisions": [
+    "timestamp",
+    "day",
+    "month",
+    "range",
+    "unknown"
+  ],
+  "identityRules": [
+    "保留现有articleId",
+    "eventId关联必须有主体/动作/时间证据",
+    "同URL新证据不等于重复事件",
+    "旧反馈继续绑定原revision/contentHash"
+  ],
+  "sortingRules": {
+    "recentChanges": "event/source date with explicit basis; unknown dates separately labelled",
+    "recentlyAdded": "editorialPublishedAt",
+    "classic": "task and mechanism; not publication recency"
+  },
+  "runtimePreference": {
+    "source": "custom",
+    "model": "Kimi-K3.1-Pro",
+    "reasoning": "high"
+  },
+  "scopeBoundary": "M0定义与试点输入；不声称私人后端、全库分类迁移或持续运行已完成"
+}

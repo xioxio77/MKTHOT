@@ -1,0 +1,204 @@
+{
+  "channels" : [
+    {
+      "channel" : "GitHub 开源创意开发大赛",
+      "finding" : "2026 年 10 月 9 日至 25 日运行，以麦当劳官方 MCP 为题，用前 3 名巨无霸券和前 100 名提交 workbuddy.md 换 3,000 积分推动真实配置与公开示范；按 Star 排榜同时引发社区刷票争议，总参赛库与提交占比未公开。",
+      "sourceIds" : [
+        "workbuddy-github-mcd",
+        "workbuddy-tencent-cloud",
+        "workbuddy-v2ex-star"
+      ]
+    },
+    {
+      "channel" : "麦当劳中国开放平台 MCP 服务",
+      "finding" : "向开发者开放真实菜单、158 款餐品营养数据、优惠券与算价接口，提供低门槛、贴日常的联调场景。",
+      "sourceIds" : [
+        "workbuddy-mcd-mcp",
+        "workbuddy-github-mcd"
+      ]
+    },
+    {
+      "channel" : "深圳 1024 主题门店",
+      "finding" : "10 月 20 日至 11 月 1 日在留仙洞、高新中五道、田面国际文创小镇等 4 家门店落地 5 米高巨型 Buddy、“10.24 秒找 Bug”挑战与职场谐音吊旗，面向写字楼白领制造线下认知与拍照触点；门店核销与转化未公开。",
+      "sourceIds" : [
+        "workbuddy-shenzhen-store",
+        "ai-office-2026-ooh"
+      ]
+    },
+    {
+      "channel" : "机场与地铁品牌户外（同期对照）",
+      "finding" : "WorkBuddy 同期仍投放地铁「我帮你」与 9 月机场「百企携手同行」Logo 墙承接 B 端背书，与千问办公、豆包工作共同构成两笔预算分工；三家投放费用与留存数据均未公开。",
+      "sourceIds" : [
+        "ai-office-2026-ooh"
+      ]
+    }
+  ],
+  "contentHash" : "89d49623139992ca5e068a2abf994a61d32e143c1ccefd87a0f2f0ca5487aca7",
+  "dek" : "同行都在机场铺灯箱时，WorkBuddy 借麦当劳 1024 与一份 workbuddy.md，把联名变成真实上手教程。",
+  "evidenceBoundary" : "千问办公、豆包工作与 WorkBuddy 2026 年买量与线下投放格局（含机场、写字楼至电梯间广告）见澎湃新闻报道；麦当劳 1024 创意赛赛期（10/9–10/25，10/26 00:00 定榜）、workbuddy.md 条款与奖品梯度出自官方 GitHub 仓库与腾讯云开发者社区文章；深圳主题店装置与吊旗实拍见公开实拍报道，V2EX 求 Star 帖属局部社区样本。三家户外花费、总参赛仓库数、提交 workbuddy.md 占比、门店核销及节后留存均未公开。四张原图当前均为 local-study，仅限本机工作台研读，不打包进入公开站 dist/。",
+  "id" : "cn-2026-mcdonalds-workbuddy-1024",
+  "openQuestions" : [
+    "先砸机场还是先切日常场景：预算只够打一条线时，我倾向先拿高重合场景跑出第一批真实用法——大屏没有口碑托底很容易烧完就忘。但 B 端采购周期长，先做门面未必错。换作你接手，会押哪边？",
+    "开源创意赛怎么防刷榜：纯按 GitHub Star 排榜几乎一定会引来互赞，我更倾向用“基础 Star 门槛 + 真实安装/调用验证或编辑加权”替掉单一 Star 榜。如果下次由你改赛制，会怎么平衡热度和水分？"
+  ],
+  "question" : "机场灯箱已经铺满三家大厂的 AI 办公广告，WorkBuddy 为什么还要专门去做一顿 1024 的麦当劳？",
+  "revision" : "v2-r3",
+  "sections" : [
+    {
+      "paragraphs" : [
+        "2026 年下半年在机场走一圈，千问办公、豆包工作和 WorkBuddy 的灯箱很容易看串。把三家同期的投放摆到同一张表里，反倒能看出一个容易被忽略的事实：它们并不是在讲同一句话，而是在补当下最缺的那块拼图。",
+        "| 产品 | 2026 核心户外与口号 | 画面主角 | 它最想抢的位置 |\n|---|---|---|---|\n| 阿里 · 千问办公 | 机场、地铁铺「专业人士，用千问办公」 | 律师、工程师、科学家等垂直职业 | 跳出纯技术人群，往非技术专业岗位扩（句式贴近飞书的「先进团队，先用飞书」） |\n| 字节 · 豆包工作 | 从「你说，豆包干」→「工作新习惯，先让豆包干」→ 联手飞书后的「AI 新时代，我们用豆包工作」 | 早期列文档/PPT/表格/代码；下半年换成海底捞、瑞幸、上汽等企业“员工工卡墙” | 借豆包的国民熟脸和飞书企业入口，把个人习惯翻成组织集体采购 |\n| 腾讯 · WorkBuddy | 年中地铁推谐音梗「我帮你」；9 月起机场铺「百企携手同行」 | 地铁是写代码、做内容等打工人分镜；机场是伊利、长安、携程等百余家企业 Logo 墙 | 地铁铺熟脸，机场立大客户背书，但离“让人亲手配通一个 Agent”还差一步 |",
+        "第一眼看 WorkBuddy 找麦当劳，很容易把它归成“别人砸机场、它聪明省钱”。但我把三家的动作拉齐后，看法有了一点修正：WorkBuddy 并没有省掉机场的钱，9 月的百企 Logo 墙照样在投。因为 B 端采购要看大厂背书和靠谱感，这笔账麦当劳替不了。",
+        "千问和豆包没碰 1024，也未必是没注意到。千问正急着往律师、科研这些圈层扩，绑上程序员节和汉堡反而容易把自己缩回码农圈；豆包背靠飞书，重心是推动公司整建制采购。反过来，WorkBuddy 从腾讯云代码助手团队长出来，开发者本来就是基本盘，借 1024 才顺理成章。",
+        "**它真正做对的，不是用联名取代大屏，而是把预算拆成了两笔账：机场给决策者买信任，麦当劳给一线使用者买上手。**"
+      ],
+      "sourceIds" : [
+        "ai-office-2026-ooh",
+        "workbuddy-tencent-cloud"
+      ],
+      "title" : "先看同台的三家，各自在补什么"
+    },
+    {
+      "paragraphs" : [
+        "营销里最难同时占到的两头，是精准和性价比——精准往往贵，便宜的流量通常又太散。麦当劳 1024 恰好落在交界处。",
+        "10 月 24 日程序员节，麦当劳中国已经办了好几年，巨无霸谐音“巨无 BUG”、摩斯码领券、软件园派对早就有现成的受众记忆。有意思的是，这么熟的一个年度节点，以前很少见到软件或科技品牌深度切进去联名。WorkBuddy 踩进来，等于省掉了自己造节、教育受众的大半成本。",
+        "更实在的是人群重合。麦当劳本来就是腾讯员工和许多写字楼白领的高频工作餐，中午在工位吃麦当劳的人，和最早愿意尝鲜 Agent、也真有杂活要处理的人高度重合。1024 又天然连着代码和工具，两边拼在一起不生硬。后来的线上大赛和门店动作，其实都是从这个源头顺着长出来的。"
+      ],
+      "sourceIds" : [
+        "workbuddy-tencent-cloud",
+        "workbuddy-github-mcd",
+        "ai-office-2026-ooh"
+      ],
+      "title" : "源头这一步，为什么既准又划算"
+    },
+    {
+      "paragraphs" : [
+        "2026 年 10 月，麦当劳中国通过开放平台把真实菜单、158 款餐品的营养数据、优惠券和算价接口做成了官方 MCP 服务，并从 10 月 9 日到 25 日联合 WorkBuddy 办了场 GitHub 创意开发大赛 [ 图 01 ]。翻完比赛规则，最值得留意的有两点：",
+        "- 「奖品直接给当天用得上的东西」：排行榜前 3 名拿 50 次、30 次、20 次巨无霸免费兑换券，加 10,240 积分；靠前名次另有程序员节徽章、汉堡回车键周边。\n- 「专项奖绑死了真实使用过程」：前 100 名想额外拿 WorkBuddy 的 3,000 积分，必须在开源仓库里提交一份 `workbuddy.md`，完整记录用 WorkBuddy 构思、写代码、调试麦当劳 MCP 的对话上下文。",
+        "**在我看，这一条比奖品本身更值钱。**为了拿到积分，参赛者必须把客户端装好、配通麦当劳 MCP 的 Token、真跑出一个能用的 Skill。",
+        "比赛期间冒出的作品也大多贴着日常：按身高体重算麦当劳减脂三餐的 McFit Coach、算早餐卡和优惠券怎么凑单最省的“麦麦值不值”、追踪三件套到手价的“巨无霸指数”。每一份公开仓库里的 `workbuddy.md`，顺手都变成了挂在 GitHub 上的真人示范。",
+        "10 月 20 日到 11 月 1 日，双方又在深圳开了主题店：田面国际文创小镇户外摆出怀抱红盒薯条的 5 米高巨型充气 Buddy [ 图 02 ] 和复古掌机造型的“限时 10.24 秒找出 BUG”互动游戏墙 [ 图 04 ]。",
+        "留仙洞门店吊顶挂满橙青双标谐音吊旗——“PRD里『薯条』新需求”“写文档『新地』有数”“需求再急也能『吉士』交付”“代码『巨无BUG』” [ 图 03 ]。两边分工很清楚：GitHub 把程序员拉进来动手，深圳门店让普通白领中午吃饭时也能看懂、顺手拍一张。"
+      ],
+      "sourceIds" : [
+        "workbuddy-github-mcd",
+        "workbuddy-mcd-mcp",
+        "workbuddy-tencent-cloud",
+        "workbuddy-shenzhen-store",
+        "ai-office-2026-ooh"
+      ],
+      "title" : "把联名做成上手教程，关键在一份 workbuddy.md"
+    },
+    {
+      "paragraphs" : [
+        "把三家这两年的投放连起来看，AI 办公工具的推广大致走过三步：",
+        "- 「先说“我能干活”」：地铁和电梯里反复讲写文档、做表格、写代码，先把 AI 从陪聊挪到办公桌上。\n- 「再证“我靠得住”」：机场里拼专业人士形象、拼大厂工卡墙、拼百企 Logo 墙，争的是企业采购的安全感。这一步很快会变贵，画面也越来越像。\n- 「开始拼“谁能让人低门槛用出第一回”」：WorkBuddy 借麦当劳 1024 给出的思路，是拿一小块预算放进高频生活场景里，用轻巧任务换用户的第一次真实配置。",
+        "不过这案子的两处隐患也摆在明面上。第一，大赛直接按 GitHub Star 数排榜，50 次巨无霸券挂出来之后，V2EX 等开发者社区很快出现公开“求 Star”的拉票帖，高 Star 不等于 Skill 真有人复用。",
+        "第二，用 WorkBuddy 写个点汉堡的工具确实好玩，但节后回到工位，这些人还会不会继续拿它改表格、写汇报甚至续费，联名管不了这一步，还得产品自己接住。"
+      ],
+      "sourceIds" : [
+        "workbuddy-github-mcd",
+        "ai-office-2026-ooh",
+        "workbuddy-v2ex-star"
+      ],
+      "title" : "放在整个 AI 办公营销里看，这案子卡在哪一步"
+    }
+  ],
+  "sources" : [
+    {
+      "id" : "workbuddy-github-mcd",
+      "note" : "一手活动仓库，核实赛期（10/9–10/25，10/26 00:00 定榜）、麦当劳官方 MCP 能力、巨无霸券与积分梯度及提交 workbuddy.md 专项奖条款。",
+      "publisher" : "麦当劳中国 / GitHub",
+      "title" : "麦当劳中国官方 GitHub 仓库：M-China/mcd-developer-innovation-challenge",
+      "url" : "https://github.com/M-China/mcd-developer-innovation-challenge"
+    },
+    {
+      "id" : "workbuddy-tencent-cloud",
+      "note" : "官方联合活动说明页，核实 WorkBuddy 专项 3,000 积分机制与参赛指引。",
+      "publisher" : "腾讯云开发者社区",
+      "title" : "麦当劳 1024 × WorkBuddy 联合创意开发大赛活动介绍",
+      "url" : "https://developer.cloud.tencent.com/article/2758235?policyId=1004"
+    },
+    {
+      "id" : "workbuddy-mcd-mcp",
+      "note" : "官方开放平台入口，核实菜单、158 款餐品营养数据、优惠券与算价 MCP 接口。",
+      "publisher" : "麦当劳中国开放平台",
+      "title" : "麦当劳中国开放平台 MCP 服务公开文档",
+      "url" : "https://open.mcd.cn"
+    },
+    {
+      "id" : "ai-office-2026-ooh",
+      "note" : "公开行业评论报道，核实 2026 年千问办公、豆包工作与 WorkBuddy 同步加码入口和线下投放，以及 WorkBuddy 覆盖机场、写字楼与电梯间的广告背景；文中预算估算属媒体口径，不作财务实证。",
+      "publisher" : "澎湃新闻·湃客",
+      "title" : "2027年，AI办公广告战才真正打响",
+      "url" : "https://www.thepaper.cn/newsDetail_forward_34622254"
+    },
+    {
+      "id" : "workbuddy-v2ex-star",
+      "note" : "开发者社区一手公开帖样本，印证按 GitHub Star 排榜机制下出现公开求 Star 拉票现象；属局部社区样本，不代表全体参赛者统计。",
+      "publisher" : "V2EX 开发者社区",
+      "title" : "WorkBuddy × 麦当劳，程序员创意开发大赛（求 Star Orz）",
+      "url" : "https://www.v2ex.com/t/1247583"
+    },
+    {
+      "id" : "workbuddy-shenzhen-store",
+      "note" : "深圳 1024 主题门店一手现场图文记录，提供 [ 图 02 ] 至 [ 图 04 ] 原图出处，核实田面店 5 米高巨型 Buddy、留仙洞店四面谐音吊旗与 10.24 秒 Debug 互动墙细节。",
+      "publisher" : "花生AI / 微信公众号实拍报道",
+      "title" : "用 WorkBuddy 在麦当劳真吃香：1024 程序员节深圳主题店实拍与体验",
+      "url" : "https://mp.weixin.qq.com/s/p85mUirSTYg45OwGt6FNMg"
+    }
+  ],
+  "themes" : [
+    "AI × 营销",
+    "联名切口",
+    "中国"
+  ],
+  "title" : "WorkBuddy × 麦当劳：一顿工作餐，换份开源说明书",
+  "valueType" : "learnable-play",
+  "visualReferences" : [
+    {
+      "asset" : "workbuddy-1.jpg",
+      "displayRights" : "local-study",
+      "label" : "1024 联合活动 · 官方主视觉",
+      "observation" : "官方青绿像素风主视觉：右上角并排 WORK BUDD>_ 与麦当劳金色 M，主标“麦当劳程序员创意开发大赛 / 和 WorkBuddy 一起 脑洞全开！”，右侧复古电脑屏写 M-CODE 1024 程序员节，左下机器人抱笔记本配代码字样，右下配像素薯条。",
+      "observedAt" : "2026-12-04",
+      "sha256" : "5397553a1390188ca0bf5cf5bddb3fcad235923bf91a4556f7e67047c0a3e4fd",
+      "sourcePageUrl" : "https://developer.cloud.tencent.com/article/2758235?policyId=1004",
+      "url" : "https://developer.qcloudimg.com/http-save/yehe-675498/54fee70215ff0fea0101b0c735b0447d.jpg"
+    },
+    {
+      "asset" : "workbuddy-2.jpg",
+      "displayRights" : "local-study",
+      "label" : "深圳田面店 · 5 米高巨型 Buddy",
+      "observation" : "深圳田面国际文创小镇户外实拍：5 米高巨型充气 WorkBuddy 怀抱大号红色麦当劳薯条盒坐在蓝白像素地贴上，背后青蓝代码背板印 WorkBuddy /<01010101 -code 与像素汉堡、键盘、薯条，前方两侧摆二维码方箱。",
+      "observedAt" : "2026-12-04",
+      "sha256" : "99e7eb35c638b2edf30d6b76b7888b56796b3ded9eb4d2f3b15d253858d83271",
+      "sourcePageUrl" : "https://mp.weixin.qq.com/s/p85mUirSTYg45OwGt6FNMg",
+      "url" : "https://mmbiz.qpic.cn/sz_mmbiz_jpg/aNEfzwzDSWibb1poULWAavbf6iaSJ8Qujsib8NPjeUNQa9F4llsevKXSiajNzYZCsamuyibick0BtxbNGicVXPynsEibhXnGKhRIaDiagETrfDlvpzsk/640?from=appmsg"
+    },
+    {
+      "asset" : "workbuddy-3.jpg",
+      "displayRights" : "local-study",
+      "label" : "深圳留仙洞店 · 职场谐音吊旗",
+      "observation" : "留仙洞主题店室内吊顶实拍：橙青交替四面吊旗均挂双标，分别写“代码巨无BUG”“写文档→（新地）有数”“需求再急也能吉士交付”“PRD里薯条新需求”，每条下方直连 WorkBuddy 对应功能与像素餐品。",
+      "observedAt" : "2026-12-04",
+      "sha256" : "15975a7dd301e41cf661034395fd4147bf33dd17e6f80009303b6029639b2f4a",
+      "sourcePageUrl" : "https://mp.weixin.qq.com/s/p85mUirSTYg45OwGt6FNMg",
+      "url" : "https://mmbiz.qpic.cn/sz_mmbiz_jpg/aNEfzwzDSW9mFlCeVRHPDqLW5W0lNARNvV2Ria7hjjEIr0SCOosiaRUOjyTPh26IuycNB8K6uP1nvN9hqYpSW7a9HDpFWdpwyGJic2UiaI1fXDc/640?from=appmsg"
+    },
+    {
+      "asset" : "workbuddy-4.jpg",
+      "displayRights" : "local-study",
+      "label" : "深圳主题店 · 10.24 秒 Debug 游戏墙",
+      "observation" : "户外互动装置实拍：复古掌机造型墙印“和WorkBuddy一起Debug / 找出 BUG / 开始挑战”，底座注 © 2026 McDonald's，右立“限时10.24秒挑战”“抽取WorkBuddy&麦麦周边”“WorkBuddy加持”三块像素路标，地贴印“腾讯WorkBuddy AI办公全能助手”。",
+      "observedAt" : "2026-12-04",
+      "sha256" : "f387f256dc653a629b3f4ee6533efb7279a3476587c31d4ff950ac33a9e1c377",
+      "sourcePageUrl" : "https://mp.weixin.qq.com/s/p85mUirSTYg45OwGt6FNMg",
+      "url" : "https://mmbiz.qpic.cn/mmbiz_jpg/aNEfzwzDSW84ACEe1SD4tlqibIh3m5Oiajfyic4MXh5Svm62kGFyfUG4Wy1oojA6YpelM4bLuEIzm19gB6LdJuMT62XnnL4o4IjQRBkrxXHWK8/640?wx_fmt=jpeg"
+    }
+  ],
+  "webEdition" : {
+    "body" : "2026 年下半年，千问办公、豆包工作与 WorkBuddy 同步加码线下与入口投放，WorkBuddy 也把广告铺进机场、写字楼和电梯间。这类曝光能替企业采购建立信任，却很难让打工人真在电脑上配通一个 AI 工具。\n\nWorkBuddy 10 月切进麦当劳 1024 程序员节，刚好补上这一环。青绿像素风的联合主视觉把两家标志和复古电脑屏幕摆在一起 [ 图 01 ]，在工位吃麦当劳的程序员与白领，恰好也是最早愿尝鲜 Agent 的人群。\n\n麦当劳开放菜单、营养与优惠券 MCP 后，双方在 GitHub 办起开发赛：前 100 名想多拿 3,000 积分，必须交一份记录开发对话的 workbuddy.md，把福利绑在真实配置上。短板同样明显：按 Star 排榜已引出公开求 Star 拉票，节后能否留到日常办公才是真考验。",
+    "representativeAsset" : "workbuddy-1.jpg"
+  }
+}

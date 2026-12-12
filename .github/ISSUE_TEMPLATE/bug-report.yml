@@ -1,0 +1,29 @@
+name: Bug Report
+description: Report a bug in the macOS SwiftUI workbench, Web light reader, or V2 CLI validators.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - desktop/ (macOS SwiftUI Workbench)
+        - site/ (390px Static Web Reader)
+        - app/ (V2 Validator / Discovery CLI)
+        - .agents/skills/ (Research & Issue Sprint Skills)
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps & Environment
+      description: Include macOS / Swift / Node.js versions and exact command or UI step.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true

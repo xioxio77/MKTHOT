@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "mkthot-research-visual-order-1",
+  "cases": {
+    "insight-1f976fc53fa8": ["nike-qinwen-paris.webp", "nike-qinwen-gold.webp"],
+    "insight-b6711ee9b949": ["changyanning-1.png", "changyanning-2.png"],
+    "insight-01342f1ebb35": ["hailu-1.jpg", "hailu-2.jpg"],
+    "insight-didi-12yr-service-2026": ["didi-1.webp", "didi-2.webp", "didi-3.webp", "didi-4.webp"],
+    "cn-2026-mcdonalds-workbuddy-1024": ["workbuddy-1.jpg", "workbuddy-2.jpg", "workbuddy-3.jpg", "workbuddy-4.jpg"],
+    "cn-2026-nike-shanghai-marathon-copy": ["nike-sm-2026-1.png", "nike-sm-2026-2.jpg", "nike-sm-2026-3.jpg", "nike-sm-2026-4.jpg"],
+    "gl-2026-kfc-dune-12th-spice": ["kfc-dune-2026-1.jpg", "kfc-dune-2026-2.jpg", "kfc-dune-2026-3.jpg"],
+    "cn-2026-heytea-xiaonaimo-ooh": ["heytea-xnm-2026-1.jpg", "heytea-xnm-2026-2.jpg", "heytea-xnm-2026-3.jpg"],
+    "cn-2026-999-preheating-subway": ["999-warm-2026-1.jpg", "999-warm-2026-2.jpg", "999-warm-2026-3.jpg", "999-warm-2026-4.jpg"],
+    "gl-2026-mcdonalds-mcrib-bib": ["mcrib-bib-2026-1.png", "mcrib-bib-2026-2.png", "mcrib-bib-2026-3.png"],
+    "cn-2026-chagee-zhuanxin-market": ["chagee-zx-2026-1.jpg", "chagee-zx-2026-2.jpg", "chagee-zx-2026-3.jpg", "chagee-zx-2026-4.jpg"],
+    "sg-2026-dsg-nelbd-mrt": ["dsg-nelbd-2026-1.jpg", "dsg-nelbd-2026-2.jpg", "dsg-nelbd-2026-3.jpg"]
+  }
+}
