@@ -15,6 +15,6 @@
     "test:v2": "node --test scripts/repository-policy.test.mjs scripts/v2-validate.test.mjs scripts/v2-discover.test.mjs scripts/v2-discovery-feed.test.mjs scripts/v2-discovery-html.test.mjs scripts/v2-leads.test.mjs scripts/v2-packet.test.mjs"
   },
   "dependencies": {
-    "cheerio": "1.1.2"
+    "cheerio": "1.2.0"
   }
 }
